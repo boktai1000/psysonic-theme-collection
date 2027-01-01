@@ -330,3 +330,9 @@
   --bg-elevated: #121316;
   --bg-card: #1a1b1f;
 }
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psysan-p200'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
+}
