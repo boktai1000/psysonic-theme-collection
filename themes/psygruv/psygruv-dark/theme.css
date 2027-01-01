@@ -110,3 +110,9 @@
 [data-theme='psygruv-dark'] :focus-visible {
   outline-color: #83a598;
 }
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psygruv-dark'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
+}

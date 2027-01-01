@@ -386,3 +386,27 @@ html[data-theme='psywow-blue']:not([data-font='opendyslexic']) {
     animation: none;
   }
 }
+
+/* Volume slider: make the unfilled part visible against the player bar. */
+[data-theme='psywow-blue'] .player-bar .player-volume-slider {
+  --bg-elevated: color-mix(in srgb, var(--text-primary) 34%, transparent);
+}
+
+/* Keep the faction letter clear of the menu: the list ends above it and scrolls.
+   On short windows the faction letter steps aside and the menu gets the full height. */
+@media (min-height: 781px) {
+  [data-theme='psywow-blue'][data-sidebar-collapsed='false'] .sidebar-nav {
+    margin-bottom: 108px;
+  }
+}
+@media (max-height: 780px) {
+  [data-theme='psywow-blue'][data-sidebar-collapsed='false'] .sidebar {
+    background-size: 0 0, 16px 32px, auto, 64px 64px;
+  }
+}
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psywow-blue'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
+}

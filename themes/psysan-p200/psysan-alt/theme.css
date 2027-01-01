@@ -349,3 +349,9 @@
   border: 1px solid #5d6672;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
 }
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psysan-alt'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
+}

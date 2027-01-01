@@ -309,3 +309,19 @@
 [data-theme='psymp-11-mix'] .player-bar button:has(.lucide-volume-x) {
   color: #ffffff !important;
 }
+
+/* The playing song's row is solid blue in song lists: white text and a white play triangle. */
+[data-theme='psymp-11-mix'] .song-list-row.is-current {
+  --text-primary: #ffffff;
+  --text-secondary: #ffffff;
+  --row-text: #ffffff;
+  --row-text-muted: rgba(255, 255, 255, 0.88);
+  color: #ffffff;
+}
+[data-theme='psymp-11-mix'] .song-list-row.is-current .song-list-row-btn--play {
+  color: #ffffff;
+}
+[data-theme='psymp-11-mix'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  background: #ffffff;
+  color: var(--accent);
+}

@@ -1,7 +1,7 @@
 /*
   name: PsyHog - Light
   author: boktai1000
-  version: 1.0.0
+  version: 1.0.1
   color-scheme: light
   description: Inspired by the Chao Garden in Sonic Adventure 2: a bright Hero Chao palette of sky blue, white and Chao-ball gold. Not affiliated with SEGA.
 */
@@ -207,4 +207,41 @@
 [data-theme='psyhog-light'] [data-playing='true'] .player-btn-primary {
     animation: none;
   }
+}
+
+/* Album, artist and playlist pages: the Back button sits on a blurred cover,
+   so give it its own light surface and dark text. */
+[data-theme='psyhog-light'] .album-detail-back {
+  background: color-mix(in srgb, var(--bg-card) 86%, transparent);
+  color: var(--text-primary);
+  border-color: color-mix(in srgb, var(--text-primary) 32%, transparent);
+}
+[data-theme='psyhog-light'] .album-detail-back:hover {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border-color: var(--accent);
+}
+
+/* Volume slider: make the unfilled part visible against the player bar. */
+[data-theme='psyhog-light'] .player-bar .player-volume-slider {
+  --bg-elevated: color-mix(in srgb, var(--text-primary) 26%, transparent);
+}
+
+/* Keep the Chao clear of the menu: the list ends above it and scrolls.
+   On short windows the Chao steps aside and the menu gets the full height. */
+@media (min-height: 781px) {
+  [data-theme='psyhog-light'][data-sidebar-collapsed='false'] .sidebar-nav {
+    margin-bottom: 92px;
+  }
+}
+@media (max-height: 780px) {
+  [data-theme='psyhog-light'] .sidebar::after {
+    display: none;
+  }
+}
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psyhog-light'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
 }

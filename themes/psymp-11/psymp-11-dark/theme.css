@@ -252,3 +252,9 @@
 [data-theme='psymp-11-dark'] .player-bar button:has(.lucide-volume-x) {
   color: #ffffff !important;
 }
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psymp-11-dark'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
+}

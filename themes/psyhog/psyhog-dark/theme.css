@@ -1,7 +1,7 @@
 /*
   name: PsyHog - Dark
   author: boktai1000
-  version: 1.0.0
+  version: 1.0.1
   color-scheme: dark
   description: Inspired by the Dark Chao Garden in Sonic Adventure 2: twilight violet, deep black and glowing magenta. Not affiliated with SEGA.
 */
@@ -207,4 +207,23 @@
 [data-theme='psyhog-dark'] [data-playing='true'] .player-btn-primary {
     animation: none;
   }
+}
+
+/* Keep the Chao clear of the menu: the list ends above it and scrolls.
+   On short windows the Chao steps aside and the menu gets the full height. */
+@media (min-height: 781px) {
+  [data-theme='psyhog-dark'][data-sidebar-collapsed='false'] .sidebar-nav {
+    margin-bottom: 92px;
+  }
+}
+@media (max-height: 780px) {
+  [data-theme='psyhog-dark'] .sidebar::after {
+    display: none;
+  }
+}
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psyhog-dark'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
 }
