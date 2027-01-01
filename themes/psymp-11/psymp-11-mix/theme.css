@@ -1,0 +1,311 @@
+/* PsyMP 11 - Mix v1.0.0
+   Light-blue centre pane between dark left and right sidebars, black-glass chrome and a blue orb play button. */
+
+[data-theme='psymp-11-mix'] {
+  color-scheme: light;
+
+  /* Accent: vivid WMP blue */
+  --accent: #1f82f5;
+  --accent-dim: rgba(31, 130, 245, 0.16);
+  --accent-glow: rgba(31, 130, 245, 0.5);
+  --accent-2: #4aa3ff;
+
+  /* Surfaces: light blue everywhere, no white */
+  --bg-app: #e8f1fc;
+  --bg-sidebar: #0b111a;
+  --bg-card: #dde9f8;
+  --bg-hover: #d0e1f6;
+  --bg-elevated: #d6e5f7;
+  --bg-player: #050506;
+  --bg-deep: #cfe0f3;
+  --bg-glass: rgba(222, 234, 248, 0.9);
+
+  /* Borders */
+  --border: #a7bedc;
+  --border-subtle: #c9d9ee;
+
+  /* Text */
+  --text-primary: #0f1c2e;
+  --text-secondary: #33475f;
+  --text-muted: #4a5e77;
+  --text-on-accent: #ffffff;
+
+  /* Status */
+  --danger: #c62828;
+  --positive: #23871a;
+  --warning: #b86e00;
+  --highlight: #1f82f5;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%231f4f99' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+
+  /* Player bar (black glass) */
+  --volume-accent: #1f82f5;
+  --waveform-played: #1f82f5;
+  --waveform-unplayed: #6c7787;
+  --waveform-buffered: #8f9db2;
+  --player-title: #ffffff;
+  --player-artist: #b8bdc6;
+  --player-control: #d4d8de;
+  --player-control-hover: #ffffff;
+  --player-control-hover-bg: rgba(255, 255, 255, 0.16);
+  --player-time-toggle-hover: #ffffff;
+  --player-time-toggle-active: #ffffff;
+  --player-border: rgba(255, 255, 255, 0.16);
+
+  /* Sidebar */
+  --sidebar-text: #c9d6e8;
+  --sidebar-item-hover: rgba(80, 160, 255, 0.14);
+  --sidebar-item-active-bg: #1f82f5;
+  --sidebar-item-active-text: #ffffff;
+  --sidebar-trigger-bg: #131c2a;
+  --sidebar-border: #1c2a40;
+
+  /* Tracklists: flat bright-blue selection with white text */
+  --row-hover: #d6e6f9;
+  --row-playing-bg: #1f82f5;
+  --row-playing-text: #ffffff;
+  --row-divider: #d3e1f2;
+  --row-text: #0f1c2e;
+  --row-text-secondary: #33475f;
+  --row-text-muted: #4a5e77;
+  --col-header-text: #4a5e77;
+  --col-resize-active: #1f82f5;
+
+  /* Cards */
+  --card-hover-border: #1f82f5;
+  --card-title: #0f1c2e;
+  --card-subtitle: #4a5e77;
+  --card-placeholder-bg: #cfe0f3;
+
+  /* Menus and dialogs */
+  --menu-bg: #e3edfa;
+  --menu-item-hover: #1f82f5;
+  --menu-item-active-text: #ffffff;
+  --menu-divider: #c9d9ee;
+  --border-dropdown: #a7bedc;
+  --modal-bg: #e3edfa;
+  --modal-scrim: rgba(5, 20, 40, 0.55);
+
+  /* Inputs and controls */
+  --input-bg: #dde9f8;
+  --input-border: #8fa9cc;
+  --input-focus-border: #1f82f5;
+  --button-hover: #d0e1f6;
+  --slider-track: #9fb6d4;
+  --slider-thumb: #1f82f5;
+  --slider-thumb-hover: #4aa3ff;
+  --scrollbar-thumb: #a9c0dc;
+  --scrollbar-thumb-hover: #86a6cc;
+  --scrollbar-track: #dde9f7;
+}
+
+/* Left sidebar and right queue panel: dark palette, scoped so everything inside follows it */
+[data-theme='psymp-11-mix'] .sidebar,
+[data-theme='psymp-11-mix'] [class*='queue-panel' i],
+[data-theme='psymp-11-mix'] [class*='queue' i][class*='panel' i] {
+  color-scheme: dark;
+  --text-primary: #e8eef7;
+  --text-secondary: #a9b8cc;
+  --text-muted: #7f8fa7;
+  --bg-card: #0e1520;
+  --bg-hover: #142033;
+  --bg-elevated: #121a27;
+  --border: #26354d;
+  --border-subtle: #172236;
+  --accent-dim: rgba(31, 130, 245, 0.2);
+  --row-hover: #101a2a;
+  --row-divider: #131d2d;
+  --row-text: #e8eef7;
+  --row-text-secondary: #a9b8cc;
+  --row-text-muted: #7f8fa7;
+  --card-title: #e8eef7;
+  --card-subtitle: #93a4bd;
+  --input-bg: #0a1018;
+  --input-border: #2a3d5a;
+  --button-hover: #17273d;
+  --slider-track: #66748a;
+  --sidebar-text: #c9d6e8;
+  --sidebar-item-hover: rgba(80, 160, 255, 0.14);
+  --sidebar-trigger-bg: #131c2a;
+  --sidebar-border: #1c2a40;
+}
+[data-theme='psymp-11-mix'] .sidebar {
+  background-color: #0b111a;
+  background-image: none;
+  border-right: 1px solid #1c2a40;
+}
+[data-theme='psymp-11-mix'] [class*='queue-panel' i],
+[data-theme='psymp-11-mix'] [class*='queue' i][class*='panel' i] {
+  background-color: #070b11 !important;
+  background-image: none !important;
+  border-left: 1px solid #1c2a40;
+}
+
+/* Brand strip: black glass */
+[data-theme='psymp-11-mix'] .sidebar-brand {
+  background-image: linear-gradient(180deg, #4a4d53 0%, #26282c 46%, #0a0a0b 50%, #000000 100%);
+  color: #ffffff;
+  border-bottom: 1px solid #5f6368;
+}
+
+/* Selected nav item: flat bright blue with white text */
+[data-theme='psymp-11-mix'] .sidebar a[aria-current='page'],
+[data-theme='psymp-11-mix'] .sidebar .nav-link.active,
+[data-theme='psymp-11-mix'] .sidebar .active,
+[data-theme='psymp-11-mix'] .sidebar [class*='now-playing' i],
+[data-theme='psymp-11-mix'] .sidebar [class*='nowplaying' i] {
+  background-color: #1f82f5;
+  background-image: none;
+  color: #ffffff;
+  border-radius: 3px;
+  box-shadow: none;
+}
+[data-theme='psymp-11-mix'] .sidebar a[aria-current='page'] *,
+[data-theme='psymp-11-mix'] .sidebar .nav-link.active *,
+[data-theme='psymp-11-mix'] .sidebar .active *,
+[data-theme='psymp-11-mix'] .sidebar [class*='now-playing' i] *,
+[data-theme='psymp-11-mix'] .sidebar [class*='nowplaying' i] * {
+  color: inherit;
+}
+
+/* Playing track (tracklist) and current queue item: flat bright blue, white text */
+[data-theme='psymp-11-mix'] [class*='track-row' i][class*='playing' i],
+[data-theme='psymp-11-mix'] [class*='track-row' i][class*='active' i],
+[data-theme='psymp-11-mix'] [class*='track-row' i][class*='current' i],
+[data-theme='psymp-11-mix'] [class*='queue-item' i][class*='playing' i],
+[data-theme='psymp-11-mix'] [class*='queue-item' i][class*='active' i],
+[data-theme='psymp-11-mix'] [class*='queue-item' i][class*='current' i] {
+  background-color: #1f82f5 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+}
+[data-theme='psymp-11-mix'] [class*='track-row' i][class*='playing' i] *,
+[data-theme='psymp-11-mix'] [class*='track-row' i][class*='active' i] *,
+[data-theme='psymp-11-mix'] [class*='track-row' i][class*='current' i] *,
+[data-theme='psymp-11-mix'] [class*='queue-item' i][class*='playing' i] *,
+[data-theme='psymp-11-mix'] [class*='queue-item' i][class*='active' i] *,
+[data-theme='psymp-11-mix'] [class*='queue-item' i][class*='current' i] * {
+  color: #ffffff !important;
+}
+
+/* Back button: solid and legible over the album header */
+[data-theme='psymp-11-mix'] button:has(.lucide-chevron-left),
+[data-theme='psymp-11-mix'] button:has(.lucide-arrow-left),
+[data-theme='psymp-11-mix'] button[class*='back' i]:not([class*='background' i]):not([class*='backdrop' i]),
+[data-theme='psymp-11-mix'] a[class*='back' i]:not([class*='background' i]):not([class*='backdrop' i]) {
+  background-color: #dde9f8 !important;
+  color: #0f2f5f !important;
+  border: 1px solid #5f84b8 !important;
+  font-weight: 600;
+}
+[data-theme='psymp-11-mix'] button:has(.lucide-chevron-left):hover,
+[data-theme='psymp-11-mix'] button:has(.lucide-arrow-left):hover,
+[data-theme='psymp-11-mix'] button[class*='back' i]:not([class*='background' i]):not([class*='backdrop' i]):hover,
+[data-theme='psymp-11-mix'] a[class*='back' i]:not([class*='background' i]):not([class*='backdrop' i]):hover {
+  background-color: #1f82f5 !important;
+  color: #ffffff !important;
+  border-color: #1f82f5 !important;
+}
+
+/* Player bar: black glass with a bright top edge */
+[data-theme='psymp-11-mix'] .player-bar {
+  background-image: linear-gradient(180deg, #4a4d53 0%, #26282c 46%, #0a0a0b 50%, #000000 100%);
+  border-top: 1px solid #6f7378;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* Blue halo along the top edge while playing */
+[data-theme='psymp-11-mix'][data-playing='true'] .player-bar {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 -2px 14px rgba(60, 160, 255, 0.3);
+}
+
+/* Play/pause: glass orb, dark bezel, light rising from the bottom */
+[data-theme='psymp-11-mix'] .player-bar .player-btn-primary,
+[data-theme='psymp-11-mix'] .player-bar .player-play-btn,
+[data-theme='psymp-11-mix'] .player-bar .play-btn {
+  background-image: radial-gradient(ellipse at 50% 108%, #9be3ff 0%, #38a2ff 34%, #1664d8 66%, #0b3c94 100%);
+  border: 3px solid #06080c;
+  border-radius: 50%;
+  color: #ffffff;
+  box-shadow:
+    0 0 0 1px rgba(210, 225, 245, 0.6),
+    inset 0 -7px 10px rgba(130, 215, 255, 0.55),
+    inset 0 2px 4px rgba(0, 10, 40, 0.55),
+    0 0 14px rgba(40, 150, 255, 0.85),
+    0 3px 6px rgba(0, 0, 0, 0.6);
+}
+[data-theme='psymp-11-mix'] .player-bar .player-btn-primary:hover,
+[data-theme='psymp-11-mix'] .player-bar .player-play-btn:hover,
+[data-theme='psymp-11-mix'] .player-bar .play-btn:hover {
+  background-image: radial-gradient(ellipse at 50% 108%, #c2f0ff 0%, #5cb6ff 34%, #1f78ee 66%, #0f4aa8 100%);
+  box-shadow:
+    0 0 0 1px rgba(235, 244, 255, 0.8),
+    inset 0 -7px 10px rgba(170, 230, 255, 0.65),
+    inset 0 2px 4px rgba(0, 10, 40, 0.5),
+    0 0 20px rgba(70, 175, 255, 1),
+    0 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Player bar cover art: no white frame or corners, show the full cover */
+[data-theme='psymp-11-mix'] .player-bar :has(> img) {
+  background: transparent !important;
+  border-color: transparent !important;
+  outline: none !important;
+  overflow: hidden;
+}
+[data-theme='psymp-11-mix'] .player-bar img {
+  background: transparent !important;
+}
+
+/* Queue toolbar: black glass strip with glassy round buttons */
+[data-theme='psymp-11-mix'] [class*='queue-toolbar' i],
+[data-theme='psymp-11-mix'] [class*='queue-actions' i],
+[data-theme='psymp-11-mix'] [class*='queue-controls' i],
+[data-theme='psymp-11-mix'] [class*='queue' i] div:has(> button + button + button + button) {
+  background-image: linear-gradient(180deg, #3c3f44 0%, #1d1f22 46%, #08090a 50%, #000000 100%) !important;
+  background-color: #000000 !important;
+  border-top: 1px solid #5f6368;
+  border-bottom: 1px solid #000000;
+}
+[data-theme='psymp-11-mix'] [class*='queue-toolbar' i] button,
+[data-theme='psymp-11-mix'] [class*='queue-actions' i] button,
+[data-theme='psymp-11-mix'] [class*='queue-controls' i] button,
+[data-theme='psymp-11-mix'] [class*='queue' i] div:has(> button + button + button + button) > button {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #d4d8de !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+[data-theme='psymp-11-mix'] [class*='queue-toolbar' i] button:hover,
+[data-theme='psymp-11-mix'] [class*='queue-actions' i] button:hover,
+[data-theme='psymp-11-mix'] [class*='queue-controls' i] button:hover,
+[data-theme='psymp-11-mix'] [class*='queue' i] div:has(> button + button + button + button) > button:hover {
+  background-color: #1f82f5 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border-color: #9fd0ff !important;
+  box-shadow: none;
+}
+
+/* Volume slider: unfilled part is white so the bar matches in every PsyMP 11 theme */
+[data-theme='psymp-11-mix'] .player-bar input[type='range'],
+[data-theme='psymp-11-mix'] .player-bar [class*='volume' i] {
+  --slider-track: #ffffff;
+  --bg-card: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-hover: #ffffff;
+}
+
+/* Player bar: time text and volume icon stay white */
+[data-theme='psymp-11-mix'] .player-bar [class*='time' i],
+[data-theme='psymp-11-mix'] .player-bar [class*='time' i] * {
+  color: #ffffff !important;
+}
+[data-theme='psymp-11-mix'] .player-bar [class*='volume' i] svg,
+[data-theme='psymp-11-mix'] .player-bar [class*='volume' i] button,
+[data-theme='psymp-11-mix'] .player-bar button:has(.lucide-volume),
+[data-theme='psymp-11-mix'] .player-bar button:has(.lucide-volume-1),
+[data-theme='psymp-11-mix'] .player-bar button:has(.lucide-volume-2),
+[data-theme='psymp-11-mix'] .player-bar button:has(.lucide-volume-x) {
+  color: #ffffff !important;
+}

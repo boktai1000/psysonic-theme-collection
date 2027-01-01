@@ -1,0 +1,159 @@
+/* Psy90s - Jazz — white cup, teal and purple brushstroke swoosh, 90s confetti.
+   Light theme. Inspired by the classic 90s Jazz disposable cup. */
+[data-theme='psy90s-jazz'] {
+  color-scheme: light;
+
+  --accent: #7F2A93;
+  --accent-dim: rgba(127, 42, 147, 0.12);
+  --accent-glow: rgba(0, 163, 180, 0.35);
+  --accent-2: #00A3B4;
+
+  --bg-app: #DADAE0;
+  --bg-sidebar: #CFCFD8;
+  --bg-card: #ECECF1;
+  --bg-hover: #CBCBD6;
+  --bg-elevated: #D2E6EA;
+  --bg-player: #D1D1DA;
+  --bg-deep: #C4C4CF;
+  --bg-glass: rgba(218, 218, 224, 0.88);
+
+  --border: #B2ADC0;
+  --border-subtle: #C6C3D1;
+  --border-dropdown: #A698BD;
+
+  --text-primary: #2A1638;
+  --text-secondary: #4A3860;
+  --text-muted: #5F5373;
+  --text-on-accent: #FFFFFF;
+
+  --danger: #D6336C;
+  --positive: #00977A;
+  --warning: #D99A00;
+  --highlight: #F2B600;
+
+  --select-arrow: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%237F2A93'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpolyline%20points='6%209%2012%2015%2018%209'%3E%3C/polyline%3E%3C/svg%3E");
+  --shadow-dropdown: rgba(60, 20, 80, 0.22);
+
+  --volume-accent: #00A3B4;
+  --waveform-played: #7F2A93;
+  --waveform-unplayed: #B5B0C6;
+  --waveform-buffered: #9FCFD6;
+  --player-title: #2A1638;
+  --player-artist: #4A3860;
+
+  --sidebar-item-hover: #C3C3CF;
+  --sidebar-item-active-bg: #7F2A93;
+  --sidebar-item-active-text: #FFFFFF;
+  --sidebar-text: #3B2350;
+  --sidebar-border: #B2ADC0;
+
+  --player-control: #7F2A93;
+  --player-control-hover: #00A3B4;
+  --player-control-hover-bg: rgba(0, 163, 180, 0.12);
+  --player-border: #B2ADC0;
+
+  --row-hover: #CFCFDA;
+  --row-playing-bg: rgba(0, 163, 180, 0.16);
+  --row-playing-text: #00727F;
+  --row-divider: #C6C3D1;
+
+  --card-hover-border: #00A3B4;
+  --card-title: #2A1638;
+  --card-subtitle: #4A3860;
+
+  --menu-bg: #E6E6EC;
+  --menu-item-hover: #D3D3DE;
+  --menu-item-active-text: #7F2A93;
+  --modal-bg: #E2E2E8;
+  --modal-scrim: rgba(42, 22, 56, 0.45);
+
+  --input-bg: #EFEFF3;
+  --input-border: #A698BD;
+  --input-focus-border: #00A3B4;
+  --slider-track: #B5B0C6;
+  --slider-thumb: #00A3B4;
+  --slider-thumb-hover: #7F2A93;
+  --scrollbar-thumb: #9C8CB4;
+  --scrollbar-thumb-hover: #7F2A93;
+  --scrollbar-track: #CFCFD8;
+}
+
+/* 90s confetti behind the content area */
+[data-theme='psy90s-jazz'] .main-content {
+  background-color: #DADAE0;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='180'%20height='180'%20viewBox='0%200%20180%20180'%3E%0A%3Cg%20fill='none'%20stroke-width='3.5'%20stroke-linecap='round'%20stroke-linejoin='round'%20opacity='0.17'%3E%0A%3Cpath%20d='M14,30%20q8,-12%2016,0%20t16,0%20t16,0'%20stroke='%2300A3B4'/%3E%0A%3Cpath%20d='M104,120%20q8,-12%2016,0%20t16,0%20t16,0'%20stroke='%237F2A93'/%3E%0A%3Cpath%20d='M90,22%20l8,-10%20l8,10%20l8,-10%20l8,10%20l8,-10'%20stroke='%237F2A93'/%3E%0A%3Cpath%20d='M16,100%20l8,-10%20l8,10%20l8,-10%20l8,10'%20stroke='%2300A3B4'/%3E%0A%3Cpath%20d='M130,60%20l12,22%20l-24,0%20z'%20stroke='%237F2A93'/%3E%0A%3Cpath%20d='M40,150%20l12,22%20l-24,0%20z'%20stroke='%2300A3B4'/%3E%0A%3Ccircle%20cx='88'%20cy='72'%20r='6'%20stroke='%2300A3B4'/%3E%0A%3Ccircle%20cx='160'%20cy='150'%20r='5'%20stroke='%237F2A93'/%3E%0A%3Cpath%20d='M70,160%20l10,-10%20m0,10%20l-10,-10'%20stroke='%237F2A93'/%3E%0A%3C/g%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+/* Header: zigzag and squiggle rule along the bottom edge */
+[data-theme='psy90s-jazz'] .content-header {
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='48'%20height='14'%20viewBox='0%200%2048%2014'%3E%0A%3Cpath%20d='M0,3%20L6,11%20L12,3%20L18,11%20L24,3%20L30,11%20L36,3%20L42,11%20L48,3'%20fill='none'%20stroke='%2300A3B4'%20stroke-width='3'%20stroke-linejoin='miter'/%3E%0A%3Cpath%20d='M-6,3%20q6,-8%2012,0%20t12,0%20t12,0%20t12,0%20t12,0%20t12,0'%20fill='none'%20stroke='%237F2A93'%20stroke-width='3'%20stroke-linecap='round'%20transform='translate(0,6)'/%3E%0A%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: left bottom;
+  background-size: 72px 21px;
+  padding-bottom: 16px;
+}
+
+/* Sidebar: zigzag edge only, so the nav and playlist text stays clear */
+[data-theme='psy90s-jazz'] .sidebar {
+  background-color: #CFCFD8;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='24'%20viewBox='0%200%2016%2024'%3E%0A%3Cpath%20d='M4,0%20L12,6%20L4,12%20L12,18%20L4,24'%20fill='none'%20stroke='%2300A3B4'%20stroke-width='3'%20stroke-linejoin='miter'/%3E%0A%3Cpath%20d='M8,0%20L16,6%20L8,12%20L16,18%20L8,24'%20fill='none'%20stroke='%237F2A93'%20stroke-width='3'%20stroke-linejoin='miter'%20transform='translate(-3,0)'/%3E%0A%3C/svg%3E");
+  background-repeat: repeat-y;
+  background-position: right top;
+  background-size: 24px 36px;
+  border-right: none;
+  padding-right: 16px;
+}
+[data-theme='psy90s-jazz'] .nav-link.active {
+  background: #7F2A93;
+  color: #FFFFFF;
+  box-shadow: 3px 3px 0 #00A3B4;
+}
+[data-theme='psy90s-jazz'] .nav-link.active * {
+  color: #FFFFFF;
+}
+
+/* Player bar: zigzag and squiggle rim along the top */
+[data-theme='psy90s-jazz'] .player-bar {
+  background-color: #D1D1DA;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='48'%20height='14'%20viewBox='0%200%2048%2014'%3E%0A%3Cpath%20d='M0,3%20L6,11%20L12,3%20L18,11%20L24,3%20L30,11%20L36,3%20L42,11%20L48,3'%20fill='none'%20stroke='%2300A3B4'%20stroke-width='3'%20stroke-linejoin='miter'/%3E%0A%3Cpath%20d='M-6,3%20q6,-8%2012,0%20t12,0%20t12,0%20t12,0%20t12,0%20t12,0'%20fill='none'%20stroke='%237F2A93'%20stroke-width='3'%20stroke-linecap='round'%20transform='translate(0,6)'/%3E%0A%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: left top;
+  background-size: 72px 21px;
+  border-top: none;
+  padding-top: 14px;
+}
+[data-theme='psy90s-jazz'] .player-btn-primary {
+  background: #7F2A93;
+  color: #FFFFFF;
+  box-shadow: 3px 3px 0 #00A3B4;
+}
+[data-theme='psy90s-jazz'] .player-btn-primary:hover {
+  background: #00A3B4;
+  box-shadow: 3px 3px 0 #7F2A93;
+}
+
+/* Buttons and cards: chunky 90s hard shadow */
+[data-theme='psy90s-jazz'] .btn-primary {
+  background: #7F2A93;
+  color: #FFFFFF;
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 #00A3B4;
+}
+[data-theme='psy90s-jazz'] .btn-primary:hover {
+  background: #00A3B4;
+  box-shadow: 2px 2px 0 #7F2A93;
+}
+[data-theme='psy90s-jazz'] .album-card {
+  background: #F1F1F5;
+  border: 2px solid #B8B2C8;
+  box-shadow: 4px 4px 0 rgba(0, 163, 180, 0.35);
+}
+[data-theme='psy90s-jazz'] .album-card:hover {
+  border-color: #00A3B4;
+  box-shadow: 4px 4px 0 rgba(127, 42, 147, 0.45);
+}
+[data-theme='psy90s-jazz'] .queue-panel {
+  background: #D6D6DE;
+  border-left: 3px solid #00A3B4;
+}

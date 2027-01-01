@@ -1,0 +1,261 @@
+/* PsyZoon - inspired by the Zune UI. Black canvas, big light lowercase type. */
+
+[data-theme='psyzoon'] {
+  color-scheme: dark;
+
+  /* accent: pure white (black & white only) */
+  --accent: #ffffff;
+  --accent-dim: rgba(255, 255, 255, 0.12);
+  --accent-glow: rgba(255, 255, 255, 0.30);
+  --accent-2: #cfcfcf;
+  --text-on-accent: #000000;
+
+  /* surfaces: everything black, depth comes from hairlines not shadows */
+  --bg-app: #000000;
+  --bg-sidebar: #000000;
+  --bg-card: #0b0b0b;
+  --bg-hover: #181818;
+  --bg-elevated: #121212;
+  --bg-player: #000000;
+  --bg-deep: #000000;
+  --bg-glass: rgba(0, 0, 0, 0.86);
+  --border: #262626;
+  --border-subtle: #141414;
+
+  /* text: white = selected, soft grey = everything else */
+  --text-primary: #ffffff;
+  --text-secondary: #b3b3b3;
+  --text-muted: #6b6b6b;
+
+  --danger: #ff4d4d;
+  --positive: #7fd35a;
+  --warning: #ffb020;
+  --highlight: #e6e6e6;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%23b3b3b3' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+
+  --volume-accent: var(--accent);
+  --waveform-played: var(--accent);
+  --waveform-unplayed: #5a5a5a;
+  --waveform-buffered: #858585;
+  --player-title: #ffffff;
+  --player-artist: #b3b3b3;
+
+  /* sidebar: text-only menu, no pills */
+  --sidebar-item-hover: transparent;
+  --sidebar-item-active-bg: transparent;
+  --sidebar-item-active-text: #ffffff;
+  --sidebar-text: #b3b3b3;
+  --sidebar-trigger-bg: transparent;
+  --sidebar-border: transparent;
+
+  /* player bar */
+  --player-control: #b3b3b3;
+  --player-control-hover: #ffffff;
+  --player-control-hover-bg: transparent;
+  --player-time-toggle-hover: #000000;
+  --player-time-toggle-active: var(--accent);
+  --player-border: #1c1c1c;
+
+  /* rows */
+  --row-hover: rgba(255, 255, 255, 0.05);
+  --row-playing-bg: rgba(255, 255, 255, 0.10);
+  --row-playing-text: #ffffff;
+  --row-divider: #141414;
+  --row-text: #ffffff;
+  --row-text-secondary: #b3b3b3;
+  --row-text-muted: #6b6b6b;
+  --col-header-text: #6b6b6b;
+  --col-resize-active: var(--accent);
+
+  /* cards */
+  --card-hover-border: #b3b3b3;
+  --card-title: #ffffff;
+  --card-subtitle: #b3b3b3;
+  --card-placeholder-bg: #121212;
+
+  /* menus / modals */
+  --menu-bg: #0b0b0b;
+  --menu-item-hover: #1a1a1a;
+  --menu-item-active-text: #ffffff;
+  --menu-divider: #1c1c1c;
+  --border-dropdown: #2a2a2a;
+  --shadow-dropdown: 0 8px 30px rgba(0, 0, 0, 0.9);
+  --modal-bg: #0b0b0b;
+  --modal-scrim: rgba(0, 0, 0, 0.82);
+
+  /* inputs */
+  --input-bg: #0f0f0f;
+  --input-border: #2a2a2a;
+  --input-focus-border: #b3b3b3;
+  --button-hover: #1c1c1c;
+  --slider-track: #555555;
+  --slider-thumb: #ffffff;
+  --slider-thumb-hover: var(--accent);
+  --scrollbar-thumb: #2a2a2a;
+  --scrollbar-thumb-hover: #4a4a4a;
+  --scrollbar-track: transparent;
+
+  font-family: 'Segoe UI Semilight', 'Segoe UI', 'Selawik', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* ---------- Big, light, lowercase type: the Zune signature ---------- */
+
+[data-theme='psyzoon'] h1,
+[data-theme='psyzoon'] h2,
+[data-theme='psyzoon'] h3 {
+  font-family: 'Segoe UI Light', 'Segoe UI Semilight', 'Segoe UI', 'Selawik', sans-serif;
+  font-weight: 300;
+  text-transform: lowercase;
+  letter-spacing: -0.02em;
+}
+
+[data-theme='psyzoon'] h1 {
+  font-size: clamp(2.75rem, 5.5vw, 4.5rem);
+  font-weight: 200;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  padding-bottom: 0.1em; /* room for descenders (y, g, p) above the line below */
+  color: var(--text-primary);
+}
+
+[data-theme='psyzoon'] h2 {
+  font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+  line-height: 1.1;
+  color: var(--text-secondary);
+}
+
+[data-theme='psyzoon'] h3 {
+  font-size: 1.3rem;
+  color: var(--text-secondary);
+}
+
+/* ---------- Sidebar as the Zune main menu ---------- */
+
+[data-theme='psyzoon'] aside nav a,
+[data-theme='psyzoon'] .sidebar nav a,
+[data-theme='psyzoon'] .sidebar .nav-link,
+[data-theme='psyzoon'] .sidebar-nav a,
+[data-theme='psyzoon'] .nav-item {
+  font-family: 'Segoe UI Light', 'Segoe UI Semilight', 'Segoe UI', sans-serif;
+  font-weight: 300;
+  font-size: 1.45rem;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  text-transform: lowercase;
+  color: var(--sidebar-text);
+  background: transparent;
+  border-radius: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 120ms ease;
+}
+
+[data-theme='psyzoon'] aside nav a:hover,
+[data-theme='psyzoon'] .sidebar nav a:hover,
+[data-theme='psyzoon'] .sidebar .nav-link:hover,
+[data-theme='psyzoon'] .sidebar-nav a:hover,
+[data-theme='psyzoon'] .nav-item:hover {
+  color: #ffffff;
+  background: transparent;
+}
+
+[data-theme='psyzoon'] aside nav a.active,
+[data-theme='psyzoon'] aside nav a[aria-current='page'],
+[data-theme='psyzoon'] .sidebar nav a.active,
+[data-theme='psyzoon'] .sidebar .nav-link.active,
+[data-theme='psyzoon'] .nav-item.active {
+  color: #ffffff;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* collapsed sidebar: icons only, so bring the size back down */
+[data-theme='psyzoon'][data-sidebar-collapsed='true'] aside nav a,
+[data-theme='psyzoon'][data-sidebar-collapsed='true'] .sidebar nav a,
+[data-theme='psyzoon'][data-sidebar-collapsed='true'] .nav-item {
+  font-size: 1rem;
+}
+
+/* ---------- Flat, square, minimal ---------- */
+
+[data-theme='psyzoon'] .album-card,
+[data-theme='psyzoon'] .card,
+[data-theme='psyzoon'] .album-card img,
+[data-theme='psyzoon'] .card img {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+[data-theme='psyzoon'] .album-card:hover,
+[data-theme='psyzoon'] .card:hover {
+  box-shadow: none;
+  transform: none;
+}
+
+/* small caps-y section labels become quiet grey lowercase */
+[data-theme='psyzoon'] .section-title,
+[data-theme='psyzoon'] .section-header {
+  text-transform: lowercase;
+  letter-spacing: -0.01em;
+  font-weight: 300;
+}
+
+/* now playing: let the glow be the only decoration */
+[data-theme='psyzoon'][data-playing='true'] {
+  --player-border: rgba(255, 255, 255, 0.30);
+}
+
+/* ---------- Volume slider: make the empty part of the track clearly visible ---------- */
+
+[data-theme='psyzoon'] input[type='range'][class*='volume'],
+[data-theme='psyzoon'] [class*='volume'] input[type='range'] {
+  background-color: #5a5a5a !important;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1px #8a8a8a;
+}
+
+[data-theme='psyzoon'] input[type='range'][class*='volume']::-webkit-slider-runnable-track,
+[data-theme='psyzoon'] [class*='volume'] input[type='range']::-webkit-slider-runnable-track {
+  background-color: transparent;
+}
+
+[data-theme='psyzoon'] [class*='volume'] [class*='track']:not([class*='fill']):not([class*='progress']):not([class*='level']):not([class*='thumb']) {
+  background-color: #5a5a5a !important;
+  box-shadow: inset 0 0 0 1px #8a8a8a;
+}
+
+/* ---------- Toggles: green = on, red = off (no white-on-white guessing) ---------- */
+
+[data-theme='psyzoon'] {
+  --toggle-on: #2e9e4f;
+  --toggle-off: #b83a32;
+}
+
+/* off state (default) */
+[data-theme='psyzoon'] [class*='toggle'] input[type='checkbox'] + span,
+[data-theme='psyzoon'] [class*='toggle'] input[type='checkbox'] + [class*='track'],
+[data-theme='psyzoon'] [class*='toggle'] input[type='checkbox'] + [class*='slider'],
+[data-theme='psyzoon'] [class*='switch'] input[type='checkbox'] + span,
+[data-theme='psyzoon'] [role='switch'] {
+  background: var(--toggle-off) !important;
+  border-color: var(--toggle-off) !important;
+  box-shadow: none;
+}
+
+/* on state */
+[data-theme='psyzoon'] [class*='toggle'] input[type='checkbox']:checked + span,
+[data-theme='psyzoon'] [class*='toggle'] input[type='checkbox']:checked + [class*='track'],
+[data-theme='psyzoon'] [class*='toggle'] input[type='checkbox']:checked + [class*='slider'],
+[data-theme='psyzoon'] [class*='switch'] input[type='checkbox']:checked + span,
+[data-theme='psyzoon'] [role='switch'][aria-checked='true'],
+[data-theme='psyzoon'] [role='switch'].on,
+[data-theme='psyzoon'] [role='switch'].active,
+[data-theme='psyzoon'] [role='switch'].checked,
+[data-theme='psyzoon'] [class*='toggle'].on,
+[data-theme='psyzoon'] [class*='toggle'].active,
+[data-theme='psyzoon'] [class*='toggle'].checked {
+  background: var(--toggle-on) !important;
+  border-color: var(--toggle-on) !important;
+}

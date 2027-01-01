@@ -1,0 +1,102 @@
+/* PsyKitty - Dream: strawberry, cream and caramel swiss-roll bakery. Not affiliated with Sanrio. */
+
+[data-theme='psykitty-dream'] {
+  color-scheme: light;
+  --accent: #d93860;
+  --accent-dim: rgba(217, 56, 96, 0.12);
+  --accent-glow: rgba(255, 150, 175, 0.50);
+  --accent-2: #c98a4b;
+  --bg-app: #fffaf2;
+  --bg-sidebar: #fdecd2;
+  --bg-card: #fffdf8;
+  --bg-hover: #ffe9ee;
+  --bg-elevated: #ffffff;
+  --bg-player: #ffc9d6;
+  --bg-deep: #fff1e0;
+  --bg-glass: rgba(255, 250, 242, 0.78);
+  --border: #f0cdb3;
+  --border-subtle: #f7e0cc;
+  --text-primary: #5a3326;
+  --text-secondary: #8a5a48;
+  --text-muted: #9a6b58;
+  --text-on-accent: #ffffff;
+  --danger: #b3122e;
+  --positive: #3aa66f;
+  --warning: #e8970c;
+  --highlight: #ffc93d;
+  --volume-accent: #3fbf9a;
+  --waveform-played: #d93860;
+  --waveform-unplayed: #eba0b6;
+  --waveform-buffered: #f6c3d0;
+  --player-title: #5a3326;
+  --player-artist: #7d4d3c;
+  --player-control: #b0284f;
+  --player-control-hover: #d93860;
+  --player-control-hover-bg: rgba(255, 255, 255, 0.60);
+  --player-border: #f2a7bb;
+  --sidebar-text: #6b3d2e;
+  --sidebar-item-hover: rgba(255, 255, 255, 0.60);
+  --sidebar-item-active-bg: #ffffff;
+  --sidebar-item-active-text: #d93860;
+  --sidebar-border: #f0cfa8;
+  --row-hover: #fff0e6;
+  --row-playing-bg: #ffe1e8;
+  --row-playing-text: #7a1f3d;
+  --row-divider: #f6e3d1;
+  --row-text: #5a3326;
+  --row-text-secondary: #8a5a48;
+  --row-text-muted: #9a6b58;
+  --col-header-text: #b0735a;
+  --card-hover-border: #f2859f;
+  --card-title: #5a3326;
+  --card-subtitle: #8a5a48;
+  --card-placeholder-bg: #fde6d2;
+  --menu-bg: #fffdf8;
+  --menu-item-hover: #ffeee6;
+  --menu-item-active-text: #d93860;
+  --menu-divider: #f7e0cc;
+  --border-dropdown: #f0cdb3;
+  --modal-bg: #fffdf8;
+  --modal-scrim: rgba(90, 50, 38, 0.35);
+  --input-bg: #fffdf8;
+  --input-border: #ecc3a6;
+  --input-focus-border: #e8668a;
+  --button-hover: #ffdfe6;
+  --slider-track: #f0d3bd;
+  --slider-thumb: #d93860;
+  --slider-thumb-hover: #f2557c;
+  --scrollbar-thumb: #e8b99a;
+  --scrollbar-thumb-hover: #d99a76;
+  --scrollbar-track: #fff1e2;
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23d93860' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+[data-theme='psykitty-dream'] { accent-color: var(--accent); }
+[data-theme='psykitty-dream'] ::selection { background: var(--accent-dim); color: var(--text-primary); }
+
+/* Decorative Sanrio confetti; never intercepts clicks. */
+[data-theme='psykitty-dream'] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  pointer-events: none;
+  background-image:
+    url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='260'%20height='260'%20viewBox='0%200%20260%20260'%3E%3Cg%20opacity='.34'%3E%3Cg%20transform='translate%2848%2052%29'%3E%3Ccircle%20cx='-10'%20cy='-9'%20r='5.5'%20fill='%23ffd35c'%20stroke='%23c98a4b'%20stroke-width='1.2'/%3E%3Ccircle%20cx='10'%20cy='-9'%20r='5.5'%20fill='%23ffd35c'%20stroke='%23c98a4b'%20stroke-width='1.2'/%3E%3Ccircle%20cx='-10'%20cy='-9'%20r='2'%20fill='%23e86a8a'/%3E%3Ccircle%20cx='10'%20cy='-9'%20r='2'%20fill='%23e86a8a'/%3E%3Ccircle%20r='12'%20fill='%23ffd35c'/%3E%3Ccircle%20cx='-4.5'%20cy='-1'%20r='1.6'%20fill='%235a3326'/%3E%3Ccircle%20cx='4.5'%20cy='-1'%20r='1.6'%20fill='%235a3326'/%3E%3Cellipse%20cx='0'%20cy='3.5'%20rx='2.4'%20ry='1.7'%20fill='%238a5a48'/%3E%3Ccircle%20cx='-8'%20cy='3'%20r='2.2'%20fill='%23ff9fb5'%20opacity='.7'/%3E%3Ccircle%20cx='8'%20cy='3'%20r='2.2'%20fill='%23ff9fb5'%20opacity='.7'/%3E%3C/g%3E%3Cg%20transform='translate%28184%2042%29'%3E%3Cpath%20d='M0%2011C-11%205-11-8%200-8C11-8%2011%205%200%2011Z'%20fill='%23ff5c82'/%3E%3Cpath%20d='M-6-8Q0-15%206-8Q0-10-6-8Z'%20fill='%235ac98b'/%3E%3Ccircle%20cx='-3'%20cy='-1'%20r='1.2'%20fill='%23ffe9a8'/%3E%3Ccircle%20cx='3'%20cy='0'%20r='1.2'%20fill='%23ffe9a8'/%3E%3Ccircle%20cx='0'%20cy='5'%20r='1.2'%20fill='%23ffe9a8'/%3E%3C/g%3E%3Cg%20transform='translate%2866%20178%29'%3E%3Ccircle%20r='11'%20fill='%23fff0d0'%20stroke='%23c98a4b'%20stroke-width='2'/%3E%3Cpath%20d='M0%200a3%203%200%201%201%203%203a6%206%200%201%201-6-6a8.5%208.5%200%201%201%208.5%208.5'%20fill='none'%20stroke='%23e86a8a'%20stroke-width='2'%20stroke-linecap='round'/%3E%3C/g%3E%3Cpath%20transform='translate%28194%20190%29%20scale%281.1%29'%20d='M0-10Q1-1%2010%200Q1%201%200%2010Q-1%201-10%200Q-1-1%200-10Z'%20fill='%23ffc93d'/%3E%3Ccircle%20cx='128'%20cy='112'%20r='3'%20fill='%233fbf9a'/%3E%3Ccircle%20cx='232'%20cy='110'%20r='2.5'%20fill='%23ff9fb5'/%3E%3Ccircle%20cx='18'%20cy='122'%20r='2.5'%20fill='%23c98a4b'/%3E%3Ccircle%20cx='140'%20cy='236'%20r='3'%20fill='%23ff9fb5'/%3E%3Ccircle%20cx='246'%20cy='44'%20r='2.5'%20fill='%23ffc93d'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(circle at 14px 14px, rgba(255, 150, 175, 0.12) 3px, transparent 3.6px),
+    radial-gradient(circle at 34px 34px, rgba(201, 138, 75, 0.09) 2px, transparent 2.6px);
+  background-size: 260px 260px, 40px 40px, 40px 40px;
+}
+
+[data-theme='psykitty-dream'][data-playing='true'] body::after {
+  animation: psykitty-dream-twinkle 5s ease-in-out infinite;
+}
+
+@keyframes psykitty-dream-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-theme='psykitty-dream'][data-playing='true'] body::after { animation: none; }
+}

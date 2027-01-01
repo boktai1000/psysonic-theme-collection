@@ -1,0 +1,351 @@
+/* PsySan p200 Alt — inspired by the SanDisk Sansa e200 MP3 player.
+   Sky-blue screen content, glossy black body chrome, glowing blue ring accent. */
+
+[data-theme='psysan-alt'] {
+  color-scheme: light;
+
+  /* Accent: the glowing click-wheel ring */
+  --accent: #2b5ce6;
+  --accent-dim: rgba(43, 92, 230, 0.16);
+  --accent-glow: rgba(60, 110, 255, 0.5);
+  --accent-2: #6fa8ff;
+
+  /* Content: the pale-blue screen */
+  --bg-app: #cfe4f5;
+  --bg-deep: #a9cdea;
+  --bg-card: #eaf4fc;
+  --bg-hover: #bcd8ef;
+  --bg-elevated: #f4f9fe;
+  --bg-glass: rgba(234, 244, 252, 0.88);
+
+  /* Chrome: the glossy black body */
+  --bg-sidebar: #0b0b0d;
+  --bg-player: #70777f;
+
+  --border: #8fb4d3;
+  --border-subtle: #b4d0e6;
+
+  /* Text: navy like the "Music" label */
+  --text-primary: #0f2a4d;
+  --text-secondary: #2f4f78;
+  --text-muted: #5d7a9c;
+  --text-on-accent: #ffffff;
+
+  --danger: #d63a2f;
+  --positive: #2f9e4f;
+  --warning: #d98a00;
+  --highlight: #f0a500;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23183a6b' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+
+  /* Sidebar: black body, active item lit like the blue ring */
+  --sidebar-text: #d8dce2;
+  --sidebar-item-hover: #20242e;
+  --sidebar-item-active-bg: #2b5ce6;
+  --sidebar-item-active-text: #ffffff;
+  --sidebar-trigger-bg: #17181c;
+  --sidebar-border: #26272c;
+
+  /* Player bar: black with silver controls and blue glow */
+  --player-title: #ffffff;
+  --player-artist: #eef2f6;
+  --player-control: #ffffff;
+  --player-control-hover: #ffffff;
+  --player-control-hover-bg: rgba(255, 255, 255, 0.28);
+  --player-time-toggle-hover: #ffffff;
+  --player-time-toggle-active: #ffffff;
+  --player-border: #aeb6bf;
+
+  --volume-accent: #67d34a;
+  --waveform-played: #3b6bff;
+  --waveform-unplayed: #3f464f;
+  --waveform-buffered: #565e68;
+  --slider-track: #3f464f;
+  --slider-thumb: #ffffff;
+  --slider-thumb-hover: #6fa8ff;
+
+  /* Rows */
+  --row-hover: #dcebf8;
+  --row-playing-bg: rgba(43, 92, 230, 0.18);
+  --row-playing-text: #12315a;
+  --row-divider: #b4d0e6;
+  --row-text: #0f2a4d;
+  --row-text-secondary: #2f4f78;
+  --row-text-muted: #5d7a9c;
+  --col-header-text: #3d5f87;
+  --col-resize-active: #2b5ce6;
+
+  /* Cards */
+  --card-hover-border: #2b5ce6;
+  --card-title: #0f2a4d;
+  --card-subtitle: #3d5f87;
+  --card-placeholder-bg: #bcd8ef;
+
+  /* Menus / modals */
+  --menu-bg: #f4f9fe;
+  --menu-item-hover: #bcd8ef;
+  --menu-item-active-text: #12315a;
+  --menu-divider: #b4d0e6;
+  --border-dropdown: #8fb4d3;
+  --shadow-dropdown: rgba(15, 42, 77, 0.35);
+  --modal-bg: #f4f9fe;
+  --modal-scrim: rgba(5, 15, 35, 0.6);
+
+  /* Inputs */
+  --input-bg: #f4f9fe;
+  --input-border: #8fb4d3;
+  --input-focus-border: #2b5ce6;
+  --button-hover: #bcd8ef;
+  --scrollbar-thumb: #8fb4d3;
+  --scrollbar-thumb-hover: #2b5ce6;
+  --scrollbar-track: #cfe4f5;
+}
+
+/* ---- v1.0.1 fixes: dark regions need light-on-dark text ---- */
+
+/* Sidebar: hover/accent text was dark blue on black. Brighten the accent
+   inside the sidebar only (the active item keeps the ring-blue fill). */
+[data-theme='psysan-alt'] aside,
+[data-theme='psysan-alt'] .sidebar,
+[data-theme='psysan-alt'] [class*='sidebar'] {
+  --accent: #7fb0ff;
+  --accent-dim: rgba(127, 176, 255, 0.18);
+}
+
+/* Queue panel: it sits on the black chrome, so its rows get light text
+   and a brighter blue for the playing track. */
+[data-theme='psysan-alt'] [class*='queue-panel'],
+[data-theme='psysan-alt'] [class*='queue-sidebar'],
+[data-theme='psysan-alt'] [class*='queue-list'],
+[data-theme='psysan-alt'] aside[class*='queue'] {
+  --accent: #7fb0ff;
+  --row-hover: #1c1f27;
+  --row-playing-bg: rgba(80, 130, 255, 0.28);
+  --row-playing-text: #a9c8ff;
+  --row-divider: #1e2026;
+  --row-text: #f2f2f2;
+  --row-text-secondary: #b9bcc2;
+  --row-text-muted: #8a90a0;
+}
+
+[data-theme='psysan-alt'] [class*='queue-item'],
+[data-theme='psysan-alt'] [class*='queue-track'],
+[data-theme='psysan-alt'] [class*='queue-row'] {
+  --text-primary: #f2f2f2;
+  --text-secondary: #b9bcc2;
+  --text-muted: #8a90a0;
+}
+
+/* ---- v1.0.2 ---- */
+
+/* Sidebar: any text that falls back to the body text tokens (library
+   picker "2 libraries", hovered items) must be light on the black chrome. */
+[data-theme='psysan-alt'] aside,
+[data-theme='psysan-alt'] .sidebar,
+[data-theme='psysan-alt'] [class*='sidebar'] {
+  --text-primary: #f2f2f2;
+  --text-secondary: #c9ccd2;
+  --text-muted: #9aa3b2;
+  --card-subtitle: #9aa3b2;
+}
+[data-theme='psysan-alt'] aside a:hover,
+[data-theme='psysan-alt'] aside button:hover,
+[data-theme='psysan-alt'] [class*='sidebar'] a:hover,
+[data-theme='psysan-alt'] [class*='sidebar'] button:hover,
+[data-theme='psysan-alt'] [class*='nav-link']:hover {
+  color: #ffffff;
+}
+
+/* Player bar: e200 status-bar look, glossy silver-grey with a split sheen
+   (Frutiger Aero), white text, battery-green volume. */
+[data-theme='psysan-alt'] footer[class*='player'],
+[data-theme='psysan-alt'] [class*='player-bar'],
+[data-theme='psysan-alt'] [class*='playerbar'],
+[data-theme='psysan-alt'] [class*='player-footer'] {
+  background: linear-gradient(to bottom, #a6aeb7 0%, #8d959e 48%, #6d757e 52%, #5c646d 100%);
+  --text-primary: #ffffff;
+  --text-secondary: #eef2f6;
+  --text-muted: #dfe5ec;
+}
+
+/* Cover art in the player bar: no light backing, full image visible. */
+[data-theme='psysan-alt'] [class*='player'] [class*='cover'],
+[data-theme='psysan-alt'] [class*='player'] [class*='thumb'],
+[data-theme='psysan-alt'] [class*='player'] [class*='album-art'],
+[data-theme='psysan-alt'] [class*='player'] [class*='art'] {
+  background: transparent;
+  overflow: hidden;
+}
+[data-theme='psysan-alt'] [class*='player'] img {
+  background: transparent;
+  object-fit: cover;
+}
+
+/* Album-page Back button: glossy black pill like the device body. */
+[data-theme='psysan-alt'] button[class*='back'],
+[data-theme='psysan-alt'] a[class*='back'],
+[data-theme='psysan-alt'] [class*='back-btn'],
+[data-theme='psysan-alt'] [class*='back-button'] {
+  background: linear-gradient(to bottom, #2c2e34 0%, #121316 50%, #050506 52%, #1a1b1f 100%);
+  color: #ffffff;
+  border: 1px solid #8f98a3;
+  border-radius: 999px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+[data-theme='psysan-alt'] button[class*='back']:hover,
+[data-theme='psysan-alt'] a[class*='back']:hover,
+[data-theme='psysan-alt'] [class*='back-btn']:hover,
+[data-theme='psysan-alt'] [class*='back-button']:hover {
+  border-color: #6fa8ff;
+  box-shadow: 0 0 8px rgba(60, 110, 255, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* ---- v1.0.3 ---- */
+
+/* Sidebar cards (e.g. the update/changelog notice) were a pale card with
+   light text. Make cards inside the sidebar dark so the light text reads. */
+[data-theme='psysan-alt'] aside,
+[data-theme='psysan-alt'] .sidebar,
+[data-theme='psysan-alt'] [class*='sidebar'] {
+  --bg-card: #1a1c22;
+  --bg-hover: #262a33;
+  --border: #33373f;
+}
+
+/* Queue toolbar buttons were pale-on-pale; give them a glossy dark look
+   with white icons, like the e200's black buttons. */
+[data-theme='psysan-alt'] .queue-round-btn {
+  background: linear-gradient(to bottom, #2c2e34 0%, #121316 50%, #050506 52%, #1a1b1f 100%);
+  color: #ffffff;
+  border: 1px solid #5d6672;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+[data-theme='psysan-alt'] .queue-round-btn:hover {
+  border-color: #6fa8ff;
+  box-shadow: 0 0 8px rgba(60, 110, 255, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+/* ---- v1.0.4: "home screen" blue queue panel (promoted from Alt) ----
+   Mid-blue Frutiger-Aero screen, white text with a soft shadow, and the
+   click-wheel ring blue as the glowing selection highlight. */
+[data-theme='psysan-alt'] [class*='queue-panel'],
+[data-theme='psysan-alt'] aside[class*='queue'] {
+  background: linear-gradient(to bottom, #3b82c4 0%, #2a69a8 55%, #1f559a 100%);
+  border-left: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: inset 1px 0 0 rgba(255, 255, 255, 0.25);
+  --accent: #ffffff;
+  --text-secondary: #e8f2fc;
+  --text-muted: #dbe9f8;
+  --row-hover: rgba(255, 255, 255, 0.16);
+  --row-playing-bg: #2b5ce6;
+  --row-playing-text: #ffffff;
+  --row-divider: rgba(255, 255, 255, 0.2);
+  --row-text: #ffffff;
+  --row-text-secondary: #e8f2fc;
+  --row-text-muted: #dbe9f8;
+}
+[data-theme='psysan-alt'] [class*='queue-item'],
+[data-theme='psysan-alt'] [class*='queue-track'],
+[data-theme='psysan-alt'] [class*='queue-row'] {
+  --text-primary: #ffffff;
+  --text-secondary: #e8f2fc;
+  --text-muted: #dbe9f8;
+}
+
+/* Playing / selected row: ring-blue glossy bar with a glow halo. */
+[data-theme='psysan-alt'] [class*='queue-item'][class*='active'],
+[data-theme='psysan-alt'] [class*='queue-item'][class*='current'],
+[data-theme='psysan-alt'] [class*='queue-item'][class*='playing'],
+[data-theme='psysan-alt'] [class*='queue-item'][class*='selected'],
+[data-theme='psysan-alt'] [class*='queue-item'][class*='highlight'] {
+  background: linear-gradient(to bottom, #5b8cff 0%, #2b5ce6 50%, #1a43c2 52%, #2b5ce6 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(120, 170, 255, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* Toolbar strip: frosted glass; buttons are black with a blue ring glow,
+   like the e200's black buttons around the lit wheel. */
+[data-theme='psysan-alt'] [class*='queue-toolbar'],
+[data-theme='psysan-alt'] [class*='queue-actions'],
+[data-theme='psysan-alt'] [class*='queue-controls'] {
+  background: rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+[data-theme='psysan-alt'] .queue-round-btn {
+  border: 1px solid #3b6bff;
+  box-shadow: 0 0 6px rgba(60, 110, 255, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+[data-theme='psysan-alt'] .queue-round-btn:hover {
+  border-color: #9bbcff;
+  box-shadow: 0 0 12px rgba(120, 170, 255, 1), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* ---- v1.0.5: queue header fix ----
+   The "Timeline" header strip sat on a pale background (the content
+   colour) so its text was smeared/unreadable. Make the header glossy black
+   like the device body, with white text, and keep the text shadow on the
+   rows only (a dark shadow on dark text smears it). */
+[data-theme='psysan-alt'] [class*='queue-panel'],
+[data-theme='psysan-alt'] aside[class*='queue'] {
+  --bg-app: #0e1014;
+  --bg-glass: rgba(14, 16, 20, 0.94);
+  --text-primary: #ffffff;
+}
+[data-theme='psysan-alt'] [class*='queue-header'],
+[data-theme='psysan-alt'] [class*='queue-head'],
+[data-theme='psysan-alt'] [class*='queue-title'] {
+  background: linear-gradient(to bottom, #2c2e34 0%, #121316 50%, #050506 52%, #1a1b1f 100%);
+  color: #ffffff;
+  --text-primary: #ffffff;
+  --text-secondary: #dfe5ee;
+  --text-muted: #c4cddb;
+  text-shadow: none;
+}
+[data-theme='psysan-alt'] [class*='queue-item'] {
+  text-shadow: 0 1px 1px rgba(0, 25, 70, 0.4);
+}
+
+/* ---- v1.0.6: volume hover tooltip ----
+   The "51%" bubble was white text on a pale box. Give tooltips/bubbles a
+   glossy black body with a silver edge and white text, like the e200. */
+[data-theme='psysan-alt'] [class*='tooltip']:not([class*='wrapper']):not([class*='trigger']):not([class*='container']),
+[data-theme='psysan-alt'] [class*='player'] [class*='bubble'],
+[data-theme='psysan-alt'] [class*='player'] [class*='volume'] [class*='label'],
+[data-theme='psysan-alt'] [class*='player'] [class*='volume'] [class*='value'],
+[data-theme='psysan-alt'] [class*='player'] [class*='volume'] [class*='percent'] {
+  background: linear-gradient(to bottom, #2c2e34 0%, #121316 50%, #050506 52%, #1a1b1f 100%);
+  color: #ffffff;
+  border: 1px solid #8f98a3;
+  border-radius: 6px;
+  text-shadow: none;
+}
+/* Fallback via tokens: dark surfaces inside the player bar so any popover
+   there that reads --bg-elevated/--bg-card stays dark behind white text. */
+[data-theme='psysan-alt'] footer[class*='player'],
+[data-theme='psysan-alt'] [class*='player-bar'],
+[data-theme='psysan-alt'] [class*='playerbar'],
+[data-theme='psysan-alt'] [class*='player-footer'] {
+  --bg-elevated: #121316;
+  --bg-card: #1a1b1f;
+}
+
+/* ---- Alt: glossy black selection bar (instead of ring-blue) ---- */
+[data-theme='psysan-alt'] [class*='queue-panel'],
+[data-theme='psysan-alt'] aside[class*='queue'] {
+  --row-playing-bg: #121316;
+}
+[data-theme='psysan-alt'] [class*='queue-item'][class*='active'],
+[data-theme='psysan-alt'] [class*='queue-item'][class*='current'],
+[data-theme='psysan-alt'] [class*='queue-item'][class*='playing'],
+[data-theme='psysan-alt'] [class*='queue-item'][class*='selected'],
+[data-theme='psysan-alt'] [class*='queue-item'][class*='highlight'] {
+  background: linear-gradient(to bottom, #2c2e34 0%, #121316 50%, #050506 52%, #1a1b1f 100%);
+  border: 1px solid #8f98a3;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+[data-theme='psysan-alt'] .queue-round-btn {
+  border: 1px solid #5d6672;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}

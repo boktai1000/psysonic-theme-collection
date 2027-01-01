@@ -1,0 +1,14 @@
+{
+  "id": "psygruv-light",
+  "name": "PsyGruv - Light",
+  "author": "boktai1000",
+  "version": "1.0.0",
+  "description": "Gruvbox Light (normal contrast) for Psysonic \u2014 recolour of the Gruvbox palette by morhetz. Retro, warm, groovy.",
+  "mode": "light",
+  "tags": [
+    "psygruv",
+    "gruvbox",
+    "retro",
+    "warm"
+  ]
+}

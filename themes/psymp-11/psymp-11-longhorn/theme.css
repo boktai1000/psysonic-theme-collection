@@ -1,0 +1,238 @@
+/* PsyMP 11 - Longhorn v1.0.0
+   Vista-era aqua glass chrome (sidebar, player bar, queue toolbar) over a crisp white library pane. */
+
+[data-theme='psymp-11-longhorn'] {
+  color-scheme: light;
+
+  /* Accent: vivid WMP blue */
+  --accent: #1a72e4;
+  --accent-dim: rgba(47, 120, 207, 0.14);
+  --accent-glow: rgba(60, 170, 255, 0.6);
+  --accent-2: #4db8ff;
+
+  /* Surfaces */
+  --bg-app: #ffffff;
+  --bg-sidebar: #a9dfe4;
+  --bg-card: #ffffff;
+  --bg-hover: #e4f2fb;
+  --bg-elevated: #f3f9fd;
+  --bg-player: #8fd3dc;
+  --bg-deep: #d6e9f2;
+  --bg-glass: rgba(236, 248, 251, 0.88);
+
+  /* Borders */
+  --border: #94b4c8;
+  --border-subtle: #dce8f0;
+
+  /* Text */
+  --text-primary: #14232f;
+  --text-secondary: #3d5266;
+  --text-muted: #4d6177;
+  --text-on-accent: #ffffff;
+
+  /* Status */
+  --danger: #c62828;
+  --positive: #23871a;
+  --warning: #b86e00;
+  --highlight: #2f80dc;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%231f4f99' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+
+  /* Player bar (aqua glass: dark text on light glass) */
+  --volume-accent: #0f6fe0;
+  --waveform-played: #1478f0;
+  --waveform-unplayed: #3a5f7d;
+  --waveform-buffered: #5f93b8;
+  --player-title: #06283f;
+  --player-artist: #1d4a68;
+  --player-control: #0b3a62;
+  --player-control-hover: #0a5fc8;
+  --player-control-hover-bg: rgba(255, 255, 255, 0.55);
+  --player-time-toggle-hover: #0a5fc8;
+  --player-time-toggle-active: #0a5fc8;
+  --player-border: rgba(255, 255, 255, 0.7);
+
+  /* Sidebar (aqua glass) */
+  --sidebar-text: #06283f;
+  --sidebar-item-hover: rgba(255, 255, 255, 0.45);
+  --sidebar-item-active-bg: #2f78cf;
+  --sidebar-item-active-text: #ffffff;
+  --sidebar-trigger-bg: rgba(255, 255, 255, 0.5);
+  --sidebar-border: #7fc0cf;
+
+  /* Tracklists */
+  --row-hover: #e8f2fb;
+  --row-playing-bg: #cfe3fa;
+  --row-playing-text: #0b4aa6;
+  --row-divider: #e6eef6;
+  --row-text: #14232f;
+  --row-text-secondary: #3d5266;
+  --row-text-muted: #4d6177;
+  --col-header-text: #50647b;
+  --col-resize-active: #2f78cf;
+
+  /* Cards */
+  --card-hover-border: #7fb0e8;
+  --card-title: #14232f;
+  --card-subtitle: #50647b;
+  --card-placeholder-bg: #d6e9f2;
+
+  /* Menus and dialogs */
+  --menu-bg: #f4fafd;
+  --menu-item-hover: #cfe3fa;
+  --menu-item-active-text: #0b3d80;
+  --menu-divider: #d6e4ee;
+  --border-dropdown: #8fb0c6;
+  --modal-bg: #f6fbfd;
+  --modal-scrim: rgba(5, 25, 40, 0.55);
+
+  /* Inputs and controls */
+  --input-bg: #ffffff;
+  --input-border: #8fb0c6;
+  --input-focus-border: #1a72e4;
+  --button-hover: #dcecf8;
+  --slider-track: #c3d6e4;
+  --slider-thumb: #2a98ff;
+  --slider-thumb-hover: #55b4ff;
+  --scrollbar-thumb: #b0c9da;
+  --scrollbar-thumb-hover: #8aaec7;
+  --scrollbar-track: #edf4f9;
+}
+
+/* Sidebar: aqua glass. The aurora layer is fixed to the window so the sidebar and player bar read as one backdrop. */
+[data-theme='psymp-11-longhorn'] .sidebar {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.22) 55%, rgba(255, 255, 255, 0.08) 100%),
+    radial-gradient(ellipse 120% 80% at 10% 0%, rgba(160, 240, 205, 0.95) 0%, rgba(160, 240, 205, 0) 60%), radial-gradient(ellipse 100% 70% at 90% 100%, rgba(70, 165, 240, 0.95) 0%, rgba(70, 165, 240, 0) 60%), linear-gradient(135deg, #27a3ab 0%, #52c294 42%, #3189d8 100%);
+  background-attachment: scroll, fixed, fixed, fixed;
+  border-right: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: inset -1px 0 0 rgba(20, 90, 120, 0.35);
+}
+
+/* Brand strip: black glass nav band, like the dark tab bar under the aqua title bar */
+[data-theme='psymp-11-longhorn'] .sidebar-brand {
+  background-image: linear-gradient(180deg, #4a4d53 0%, #26282c 46%, #0a0a0b 50%, #000000 100%);
+  color: #ffffff;
+  border-bottom: 1px solid #5f6368;
+}
+
+/* Selected nav item: glossy blue, like the selected tab */
+[data-theme='psymp-11-longhorn'] .sidebar a[aria-current='page'],
+[data-theme='psymp-11-longhorn'] .sidebar .nav-link.active,
+[data-theme='psymp-11-longhorn'] .sidebar .active,
+[data-theme='psymp-11-longhorn'] .sidebar [class*='now-playing' i],
+[data-theme='psymp-11-longhorn'] .sidebar [class*='nowplaying' i] {
+  background-image: linear-gradient(180deg, #5aa8f4 0%, #1d62cb 100%);
+  color: #ffffff;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px #cfe9ff, 0 0 9px rgba(40, 140, 255, 0.55);
+}
+[data-theme='psymp-11-longhorn'] .sidebar a[aria-current='page'] *,
+[data-theme='psymp-11-longhorn'] .sidebar .nav-link.active *,
+[data-theme='psymp-11-longhorn'] .sidebar .active *,
+[data-theme='psymp-11-longhorn'] .sidebar [class*='now-playing' i] *,
+[data-theme='psymp-11-longhorn'] .sidebar [class*='nowplaying' i] * {
+  color: inherit;
+}
+
+/* Back button: solid and legible over the album header */
+[data-theme='psymp-11-longhorn'] button:has(.lucide-chevron-left),
+[data-theme='psymp-11-longhorn'] button:has(.lucide-arrow-left),
+[data-theme='psymp-11-longhorn'] button[class*='back' i]:not([class*='background' i]):not([class*='backdrop' i]),
+[data-theme='psymp-11-longhorn'] a[class*='back' i]:not([class*='background' i]):not([class*='backdrop' i]) {
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  color: #14407a !important;
+  border: 1px solid #6f9bbd !important;
+  font-weight: 600;
+}
+[data-theme='psymp-11-longhorn'] button:has(.lucide-chevron-left):hover,
+[data-theme='psymp-11-longhorn'] button:has(.lucide-arrow-left):hover,
+[data-theme='psymp-11-longhorn'] button[class*='back' i]:not([class*='background' i]):not([class*='backdrop' i]):hover,
+[data-theme='psymp-11-longhorn'] a[class*='back' i]:not([class*='background' i]):not([class*='backdrop' i]):hover {
+  background-color: #dcecf8 !important;
+  border-color: #1a72e4 !important;
+}
+
+/* Player bar: aqua glass with a bright top edge */
+[data-theme='psymp-11-longhorn'] .player-bar {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.28) 50%, rgba(255, 255, 255, 0.1) 100%),
+    radial-gradient(ellipse 120% 80% at 10% 0%, rgba(160, 240, 205, 0.95) 0%, rgba(160, 240, 205, 0) 60%), radial-gradient(ellipse 100% 70% at 90% 100%, rgba(70, 165, 240, 0.95) 0%, rgba(70, 165, 240, 0) 60%), linear-gradient(135deg, #27a3ab 0%, #52c294 42%, #3189d8 100%);
+  background-attachment: scroll, fixed, fixed, fixed;
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 -1px 0 rgba(20, 90, 120, 0.3);
+}
+
+/* Soft glow along the top edge while playing */
+[data-theme='psymp-11-longhorn'][data-playing='true'] .player-bar {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 -2px 14px rgba(60, 170, 255, 0.35);
+}
+
+/* Play/pause: glass orb with a navy bezel, light rising from the bottom */
+[data-theme='psymp-11-longhorn'] .player-bar .player-btn-primary,
+[data-theme='psymp-11-longhorn'] .player-bar .player-play-btn,
+[data-theme='psymp-11-longhorn'] .player-bar .play-btn {
+  background-image: radial-gradient(ellipse at 50% 108%, #9be3ff 0%, #38a2ff 34%, #1664d8 66%, #0b3c94 100%);
+  border: 3px solid #0a2c58;
+  border-radius: 50%;
+  color: #ffffff;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.9),
+    inset 0 -7px 10px rgba(130, 215, 255, 0.55),
+    inset 0 2px 4px rgba(0, 10, 40, 0.55),
+    0 0 14px rgba(40, 150, 255, 0.8),
+    0 3px 6px rgba(0, 40, 80, 0.45);
+}
+[data-theme='psymp-11-longhorn'] .player-bar .player-btn-primary:hover,
+[data-theme='psymp-11-longhorn'] .player-bar .player-play-btn:hover,
+[data-theme='psymp-11-longhorn'] .player-bar .play-btn:hover {
+  background-image: radial-gradient(ellipse at 50% 108%, #c2f0ff 0%, #5cb6ff 34%, #1f78ee 66%, #0f4aa8 100%);
+  box-shadow:
+    0 0 0 1px #ffffff,
+    inset 0 -7px 10px rgba(170, 230, 255, 0.65),
+    inset 0 2px 4px rgba(0, 10, 40, 0.5),
+    0 0 20px rgba(70, 175, 255, 1),
+    0 3px 6px rgba(0, 40, 80, 0.45);
+}
+
+/* Player bar cover art: no frame or corners, show the full cover */
+[data-theme='psymp-11-longhorn'] .player-bar :has(> img) {
+  background: transparent !important;
+  border-color: transparent !important;
+  outline: none !important;
+  overflow: hidden;
+}
+[data-theme='psymp-11-longhorn'] .player-bar img {
+  background: transparent !important;
+}
+
+/* Queue toolbar: aqua glass strip with frosted round buttons */
+[data-theme='psymp-11-longhorn'] [class*='queue-toolbar' i],
+[data-theme='psymp-11-longhorn'] [class*='queue-actions' i],
+[data-theme='psymp-11-longhorn'] [class*='queue-controls' i],
+[data-theme='psymp-11-longhorn'] [class*='queue' i] div:has(> button + button + button + button) {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.15) 100%),
+    linear-gradient(135deg, #5cc6cf 0%, #6fcf9f 50%, #4aa0e0 100%) !important;
+  background-color: #7fcfd6 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid #5aa6b8;
+}
+[data-theme='psymp-11-longhorn'] [class*='queue-toolbar' i] button,
+[data-theme='psymp-11-longhorn'] [class*='queue-actions' i] button,
+[data-theme='psymp-11-longhorn'] [class*='queue-controls' i] button,
+[data-theme='psymp-11-longhorn'] [class*='queue' i] div:has(> button + button + button + button) > button {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+  color: #0b3a62 !important;
+  border: 1px solid rgba(255, 255, 255, 0.95) !important;
+  box-shadow: 0 1px 2px rgba(10, 70, 100, 0.35);
+}
+[data-theme='psymp-11-longhorn'] [class*='queue-toolbar' i] button:hover,
+[data-theme='psymp-11-longhorn'] [class*='queue-actions' i] button:hover,
+[data-theme='psymp-11-longhorn'] [class*='queue-controls' i] button:hover,
+[data-theme='psymp-11-longhorn'] [class*='queue' i] div:has(> button + button + button + button) > button:hover {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  color: #0a5fc8 !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 0 10px rgba(40, 150, 255, 0.8);
+}

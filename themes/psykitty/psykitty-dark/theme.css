@@ -1,0 +1,102 @@
+/* PsyKitty - Dark: Kuromi midnight violet, cool purple with pink touches. Not affiliated with Sanrio. */
+
+[data-theme='psykitty-dark'] {
+  color-scheme: dark;
+  --accent: #a97bff;
+  --accent-dim: rgba(169, 123, 255, 0.18);
+  --accent-glow: rgba(169, 123, 255, 0.50);
+  --accent-2: #ff8fcf;
+  --bg-app: #16112a;
+  --bg-sidebar: #100b20;
+  --bg-card: #231a3a;
+  --bg-hover: #2f2350;
+  --bg-elevated: #2a1f46;
+  --bg-player: #0e0a1c;
+  --bg-deep: #0b0717;
+  --bg-glass: rgba(22, 17, 42, 0.78);
+  --border: #3a2d62;
+  --border-subtle: #2a2049;
+  --text-primary: #f1eaff;
+  --text-secondary: #cbbdf0;
+  --text-muted: #9d8fc4;
+  --text-on-accent: #150b22;
+  --danger: #ff5470;
+  --positive: #4ade80;
+  --warning: #fbbf24;
+  --highlight: #ffd86b;
+  --volume-accent: #ff8fcf;
+  --waveform-played: #a97bff;
+  --waveform-unplayed: #54457f;
+  --waveform-buffered: #3a2d62;
+  --player-title: #f1eaff;
+  --player-artist: #cbbdf0;
+  --player-control: #e4d6ff;
+  --player-control-hover: #c9a8ff;
+  --player-control-hover-bg: rgba(169, 123, 255, 0.20);
+  --player-border: #3f3068;
+  --sidebar-text: #d6c9f5;
+  --sidebar-item-hover: rgba(169, 123, 255, 0.16);
+  --sidebar-item-active-bg: rgba(169, 123, 255, 0.20);
+  --sidebar-item-active-text: #c9a8ff;
+  --sidebar-border: #261c44;
+  --row-hover: #261c40;
+  --row-playing-bg: rgba(169, 123, 255, 0.18);
+  --row-playing-text: #dcc8ff;
+  --row-divider: #2a2049;
+  --row-text: #f1eaff;
+  --row-text-secondary: #cbbdf0;
+  --row-text-muted: #9d8fc4;
+  --col-header-text: #aa98d6;
+  --card-hover-border: #a97bff;
+  --card-title: #f1eaff;
+  --card-subtitle: #cbbdf0;
+  --card-placeholder-bg: #2f2350;
+  --menu-bg: #1f1736;
+  --menu-item-hover: #2f2350;
+  --menu-item-active-text: #a97bff;
+  --menu-divider: #2a2049;
+  --border-dropdown: #3a2d62;
+  --modal-bg: #1f1736;
+  --modal-scrim: rgba(5, 2, 14, 0.65);
+  --input-bg: #130d24;
+  --input-border: #473a78;
+  --input-focus-border: #a97bff;
+  --button-hover: #372a5e;
+  --slider-track: #40336e;
+  --slider-thumb: #a97bff;
+  --slider-thumb-hover: #c4a0ff;
+  --scrollbar-thumb: #52457f;
+  --scrollbar-thumb-hover: #7060a8;
+  --scrollbar-track: #130d24;
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23c9a8ff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+[data-theme='psykitty-dark'] { accent-color: var(--accent); }
+[data-theme='psykitty-dark'] ::selection { background: var(--accent-dim); color: var(--text-primary); }
+
+/* Decorative Sanrio confetti; never intercepts clicks. */
+[data-theme='psykitty-dark'] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  pointer-events: none;
+  background-image:
+    url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='260'%20height='260'%20viewBox='0%200%20260%20260'%3E%3Cg%20opacity='.26'%3E%3Cg%20transform='translate%2840%2044%29'%3E%3Cpath%20d='M-12%202a12%2011%200%201%201%2024%200c0%204-3%206-4%208v5h-16v-5c-1-2-4-4-4-8z'%20fill='%23e4d6ff'/%3E%3Ccircle%20cx='-5'%20cy='3'%20r='3'%20fill='%2316112a'/%3E%3Ccircle%20cx='5'%20cy='3'%20r='3'%20fill='%2316112a'/%3E%3Cpath%20d='M0%208l-2%203h4z'%20fill='%2316112a'/%3E%3Cg%20transform='translate%2811%20-8%29%20scale%28.55%29'%20fill='%23ff8fcf'%3E%3Cpath%20d='M0%200L-18-10Q-22%200-18%2010Z'/%3E%3Cpath%20d='M0%200L18-10Q22%200%2018%2010Z'/%3E%3C/g%3E%3C/g%3E%3Cpath%20transform='translate%28176%2034%29%20scale%281%29'%20d='M0-12l3.5%208%208.5.8-6.5%205.7%202%208.5L0%206l-7.5%204.5%202-8.5L-12-3.2l8.5-.8z'%20fill='%23a97bff'/%3E%3Cpath%20transform='translate%2870%20176%29'%20d='M0-11a11%2011%200%201%200%209%2017a9%209%200%201%201-9-17z'%20fill='%23e4d6ff'/%3E%3Cpath%20transform='translate%28192%20196%29'%20d='M0%204c-3-6-13-3-13%204%200%207%2013%2014%2013%2014s13-7%2013-14c0-7-10-10-13-4z'%20fill='%23b48bff'%20/%3E%3Ccircle%20cx='126'%20cy='110'%20r='3'%20fill='%23a97bff'/%3E%3Ccircle%20cx='224'%20cy='100'%20r='2.5'%20fill='%23ff8fcf'/%3E%3Ccircle%20cx='20'%20cy='124'%20r='2.5'%20fill='%23e4d6ff'/%3E%3Ccircle%20cx='150'%20cy='236'%20r='3'%20fill='%238f6bd8'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(circle at 14px 14px, rgba(169, 123, 255, 0.11) 3px, transparent 3.6px),
+    radial-gradient(circle at 34px 34px, rgba(255, 143, 207, 0.06) 2px, transparent 2.6px);
+  background-size: 260px 260px, 40px 40px, 40px 40px;
+}
+
+[data-theme='psykitty-dark'][data-playing='true'] body::after {
+  animation: psykitty-dark-twinkle 5s ease-in-out infinite;
+}
+
+@keyframes psykitty-dark-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-theme='psykitty-dark'][data-playing='true'] body::after { animation: none; }
+}

@@ -1,0 +1,210 @@
+/*
+  name: PsyHog - Light
+  author: boktai1000
+  version: 1.0.0
+  color-scheme: light
+  description: Inspired by the Chao Garden in Sonic Adventure 2: a bright Hero Chao palette of sky blue, white and Chao-ball gold. Not affiliated with SEGA.
+*/
+
+[data-theme='psyhog-light'] {
+  color-scheme: light;
+
+  /* Accent */
+  --accent: #1b78cc;
+  --accent-dim: rgba(27,120,204,0.14);
+  --accent-glow: rgba(27,120,204,0.35);
+  --accent-2: #ffcf2e;
+
+  /* Backgrounds */
+  --bg-app: #f3faff;
+  --bg-sidebar: #bfe2fa;
+  --bg-card: #ffffff;
+  --bg-hover: #e0f1fd;
+  --bg-elevated: #ffffff;
+  --bg-player: #dff1fd;
+  --bg-deep: #cfe7f7;
+  --bg-glass: rgba(243,250,255,0.82);
+
+  /* Borders */
+  --border: #b5d8f0;
+  --border-subtle: #d9ecf8;
+  --border-dropdown: #b5d8f0;
+
+  /* Text */
+  --text-primary: #16385a;
+  --text-secondary: #3d6389;
+  --text-muted: #5f7f9f;
+  --text-on-accent: #ffffff;
+
+  /* Status */
+  --danger: #d9455c;
+  --positive: #1f9a5b;
+  --warning: #d98a0b;
+  --highlight: #f2b400;
+
+  --select-arrow: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%233d6389%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpolyline%20points%3D%226%209%2012%2015%2018%209%22%3E%3C%2Fpolyline%3E%3C%2Fsvg%3E");
+  --shadow-dropdown: rgba(22,56,90,0.25);
+
+  /* Player */
+  --volume-accent: #1b78cc;
+  --waveform-played: #1b78cc;
+  --waveform-unplayed: #bcd8ee;
+  --waveform-buffered: #9fc6e4;
+  --player-title: #16385a;
+  --player-artist: #3d6389;
+  --player-control: #2d5f90;
+  --player-control-hover: #1b78cc;
+  --player-control-hover-bg: rgba(27,120,204,0.12);
+  --player-border: #9fcdea;
+
+  /* Sidebar */
+  --sidebar-text: #16385a;
+  --sidebar-item-hover: rgba(255,255,255,0.55);
+  --sidebar-item-active-bg: #ffffff;
+  --sidebar-item-active-text: #1b78cc;
+  --sidebar-border: #a6cfe9;
+  --logo-color-start: #0f4f8f;
+  --logo-color-end: #1b78cc;
+
+  /* Rows */
+  --row-hover: #eaf5fd;
+  --row-playing-bg: rgba(255,207,46,0.30);
+  --row-playing-text: #0f4f8f;
+  --row-divider: #e1eef8;
+
+  /* Cards, menus, inputs */
+  --card-hover-border: #ffcf2e;
+  --menu-item-hover: #e6f3fd;
+  --modal-scrim: rgba(22,56,90,0.45);
+  --input-border: #b5d8f0;
+  --input-focus-border: #1b78cc;
+  --slider-track: #c4dff2;
+  --slider-thumb: #1b78cc;
+  --slider-thumb-hover: #145fa6;
+  --scrollbar-thumb: #9cc6e6;
+  --scrollbar-thumb-hover: #6fb0de;
+
+  /* Layout: room for the rounder card shadows */
+  --rail-shadow-room: 14px;
+
+  font-family: 'Nunito', 'Varela Round', 'Quicksand', 'Segoe UI', system-ui, sans-serif;
+}
+
+[data-theme='psyhog-light'] ::selection {
+  background: #ffe27a;
+  color: #16385a;
+}
+
+/* ── Garden shapes: everything a little rounder, like a Chao ── */
+[data-theme='psyhog-light'] .card,
+[data-theme='psyhog-light'] .album-card,
+[data-theme='psyhog-light'] .mainstage-card,
+[data-theme='psyhog-light'] .featured-card,
+[data-theme='psyhog-light'] .playlist-card {
+  border-radius: 18px;
+}
+
+[data-theme='psyhog-light'] .btn-primary,
+[data-theme='psyhog-light'] .btn-surface,
+[data-theme='psyhog-light'] .btn-ghost,
+[data-theme='psyhog-light'] .hero-play-btn {
+  border-radius: 999px;
+}
+
+[data-theme='psyhog-light'] .btn-ghost {
+  color: var(--text-primary);
+}
+
+[data-theme='psyhog-light'] .context-menu,
+[data-theme='psyhog-light'] .custom-select-dropdown,
+[data-theme='psyhog-light'] .live-search-dropdown {
+  border-radius: 14px;
+}
+
+/* Faint scattering of Chao-ball dots over the content area */
+[data-theme='psyhog-light'] .main-content {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%20viewBox='0%200%20160%20160'%3E%3Ccircle%20cx='20'%20cy='24'%20r='5'%20fill='rgba(255,207,46,0.28)'/%3E%3Ccircle%20cx='18.2'%20cy='22.2'%20r='1.6'%20fill='%23fff'%20opacity='.7'/%3E%3Ccircle%20cx='100'%20cy='70'%20r='3'%20fill='rgba(27,120,204,0.07)'/%3E%3Ccircle%20cx='142'%20cy='20'%20r='2'%20fill='rgba(27,120,204,0.07)'/%3E%3Ccircle%20cx='60'%20cy='128'%20r='4'%20fill='rgba(255,207,46,0.28)'/%3E%3Ccircle%20cx='58.6'%20cy='126.6'%20r='1.2'%20fill='%23fff'%20opacity='.7'/%3E%3Ccircle%20cx='132'%20cy='120'%20r='2.6'%20fill='rgba(27,120,204,0.07)'/%3E%3Ccircle%20cx='28'%20cy='88'%20r='2'%20fill='rgba(27,120,204,0.07)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+/* ── Sidebar ── */
+[data-theme='psyhog-light'] .nav-link {
+  border-radius: 999px;
+  margin: 2px 10px;
+  transition: background 0.18s ease, box-shadow 0.18s ease, color 0.18s ease;
+}
+
+[data-theme='psyhog-light'] .nav-link.active,
+[data-theme='psyhog-light'] .nav-link[aria-current] {
+  box-shadow: inset 0 0 0 2px #ffcf2e;
+}
+
+/* A Chao keeping watch at the bottom of the sidebar */
+[data-theme='psyhog-light'] .sidebar {
+  position: relative;
+}
+
+[data-theme='psyhog-light'] .sidebar > * {
+  position: relative;
+  z-index: 1;
+}
+
+[data-theme='psyhog-light'] .sidebar::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  width: 64px;
+  height: 76px;
+  margin-left: -32px;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2076'%3E%3Cellipse%20cx='32'%20cy='71'%20rx='18'%20ry='3'%20fill='%23000'%20opacity='.12'/%3E%3Cellipse%20cx='21'%20cy='66'%20rx='7'%20ry='4.5'%20fill='%235fb2ee'%20stroke='%23356b9e'%20stroke-width='1'/%3E%3Cellipse%20cx='43'%20cy='66'%20rx='7'%20ry='4.5'%20fill='%235fb2ee'%20stroke='%23356b9e'%20stroke-width='1'/%3E%3Cellipse%20cx='11'%20cy='52'%20rx='5'%20ry='7'%20fill='%235fb2ee'%20stroke='%23356b9e'%20stroke-width='1'%20transform='rotate(18%2011%2052)'/%3E%3Cellipse%20cx='53'%20cy='52'%20rx='5'%20ry='7'%20fill='%235fb2ee'%20stroke='%23356b9e'%20stroke-width='1'%20transform='rotate(-18%2053%2052)'/%3E%3Cellipse%20cx='32'%20cy='47'%20rx='21'%20ry='20'%20fill='%238fd0ff'%20stroke='%23356b9e'%20stroke-width='1.2'/%3E%3Cellipse%20cx='32'%20cy='55'%20rx='11'%20ry='9'%20fill='%23ffffff'/%3E%3Cellipse%20cx='24'%20cy='41'%20rx='4.6'%20ry='5.6'%20fill='%23fff'%20stroke='%23356b9e'%20stroke-width='.8'/%3E%3Cellipse%20cx='40'%20cy='41'%20rx='4.6'%20ry='5.6'%20fill='%23fff'%20stroke='%23356b9e'%20stroke-width='.8'/%3E%3Ccircle%20cx='24.8'%20cy='42'%20r='2.6'%20fill='%231e1b2e'/%3E%3Ccircle%20cx='39.2'%20cy='42'%20r='2.6'%20fill='%231e1b2e'/%3E%3Ccircle%20cx='25.6'%20cy='41'%20r='.9'%20fill='%23fff'/%3E%3Ccircle%20cx='40'%20cy='41'%20r='.9'%20fill='%23fff'/%3E%3Cpath%20d='M29%2049%20q3%203%206%200'%20fill='none'%20stroke='%231e1b2e'%20stroke-width='1.3'%20stroke-linecap='round'/%3E%3Ccircle%20cx='32'%20cy='13'%20r='8'%20fill='%23ffcf2e'%20stroke='%23356b9e'%20stroke-width='1'/%3E%3Ccircle%20cx='29.5'%20cy='10.5'%20r='2.4'%20fill='%23fff'%20opacity='.75'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 0;
+}
+
+[data-theme='psyhog-light'][data-sidebar-collapsed='true'] .sidebar::after,
+[data-theme='psyhog-light'] [data-sidebar-collapsed='true'] .sidebar::after {
+  display: none;
+}
+
+/* ── Player bar: the play button is a glossy Chao ball ── */
+[data-theme='psyhog-light'] .player-btn-primary {
+  background:
+    radial-gradient(circle at 34% 26%, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.55) 9%, rgba(255, 255, 255, 0) 26%),
+    radial-gradient(circle at 50% 46%, #8fd0ff 0%, #1b78cc 58%, #0f4f8f 100%) !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 50% !important;
+  box-shadow: 0 3px 8px rgba(15,79,143,0.45), inset 0 -4px 6px rgba(7,40,80,0.35) !important;
+  transition: transform 0.12s ease, filter 0.2s ease;
+}
+
+[data-theme='psyhog-light'] .player-btn-primary:hover {
+  transform: scale(1.06);
+}
+
+[data-theme='psyhog-light'] .player-btn-primary:active {
+  transform: scale(0.96);
+}
+
+/* While music plays the ball gives off a soft halo */
+@keyframes psyhog-light-halo {
+  0%, 100% { filter: drop-shadow(0 0 3px rgba(255,207,46,0.35)); }
+  50%      { filter: drop-shadow(0 0 9px rgba(255,207,46,0.95)); }
+}
+
+[data-theme='psyhog-light'][data-playing='true'] .player-btn-primary,
+[data-theme='psyhog-light'] [data-playing='true'] .player-btn-primary {
+  animation: psyhog-light-halo 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-theme='psyhog-light'][data-playing='true'] .player-btn-primary,
+[data-theme='psyhog-light'] [data-playing='true'] .player-btn-primary {
+    animation: none;
+  }
+}

@@ -1,0 +1,112 @@
+/* PsyGruv - Light — Gruvbox Light (medium / normal contrast) for Psysonic.
+   Palette: Gruvbox by Pavel Pertsev (morhetz) — https://github.com/morhetz/gruvbox
+   Roles follow colors/gruvbox.vim for background=light: bg0 = #fbf1c7, fg1 = #3c3836,
+   accents use the "faded" set (faded_*), selection uses the "neutral" set. */
+[data-theme='psygruv-light'] {
+  color-scheme: light;
+
+  /* Accent — gruvbox yellow, with orange as the secondary flourish */
+  --accent: #b57614;
+  --accent-dim: rgba(181, 118, 20, 0.16);
+  --accent-glow: rgba(181, 118, 20, 0.3);
+  --accent-2: #af3a03;
+
+  /* Backgrounds — bg0_h / bg0 / bg0_s / bg1 / bg2 ladder */
+  --bg-app: #fbf1c7;
+  --bg-sidebar: #ebdbb2;
+  --bg-card: #f2e5bc;
+  --bg-hover: #ebdbb2;
+  --bg-elevated: #d5c4a1;
+  --bg-player: #ebdbb2;
+  --bg-deep: #ebdbb2;
+  --bg-glass: rgba(251, 241, 199, 0.85);
+
+  /* Borders */
+  --border: #d5c4a1;
+  --border-subtle: #ebdbb2;
+  --border-dropdown: #bdae93;
+
+  /* Text — fg1 / fg2 / fg4 */
+  --text-primary: #3c3836;
+  --text-secondary: #504945;
+  --text-muted: #7c6f64;
+  --text-on-accent: #f9f5d7;
+
+  /* Status — gruvbox red / green / orange / yellow */
+  --danger: #9d0006;
+  --positive: #79740e;
+  --warning: #af3a03;
+  --highlight: #b57614;
+
+  /* Dropdown chevron (fg2) */
+  --select-arrow: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23504945%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpolyline%20points%3D%226%209%2012%2015%2018%209%22%3E%3C%2Fpolyline%3E%3C%2Fsvg%3E");
+  --shadow-dropdown: rgba(60, 56, 54, 0.28);
+
+  /* Player & waveform */
+  --volume-accent: #b57614;
+  --waveform-played: #b57614;
+  --waveform-unplayed: #d5c4a1;
+  --waveform-buffered: #bdae93;
+  --player-title: #3c3836;
+  --player-artist: #076678;
+
+  /* Sidebar */
+  --sidebar-item-hover: #d5c4a1;
+  --sidebar-item-active-bg: rgba(181, 118, 20, 0.2);
+  --sidebar-item-active-text: #af3a03;
+  --sidebar-text: #504945;
+  --sidebar-border: #d5c4a1;
+
+  /* Player bar */
+  --player-control: #504945;
+  --player-control-hover: #282828;
+  --player-control-hover-bg: #d5c4a1;
+  --player-border: #d5c4a1;
+
+  /* Track rows & lists */
+  --row-hover: #f2e5bc;
+  --row-playing-bg: rgba(181, 118, 20, 0.2);
+  --row-playing-text: #af3a03;
+  --row-divider: #ebdbb2;
+  --row-text: #3c3836;
+  --row-text-secondary: #665c54;
+  --row-text-muted: #7c6f64;
+  --col-header-text: #665c54;
+
+  /* Cards */
+  --card-hover-border: #af3a03;
+  --card-title: #3c3836;
+  --card-subtitle: #665c54;
+  --card-placeholder-bg: #ebdbb2;
+
+  /* Menus, modals & inputs */
+  --menu-bg: #f9f5d7;
+  --menu-item-hover: #ebdbb2;
+  --menu-item-active-text: #af3a03;
+  --menu-divider: #d5c4a1;
+  --modal-bg: #f9f5d7;
+  --modal-scrim: rgba(60, 56, 54, 0.45);
+  --input-bg: #f9f5d7;
+  --input-border: #d5c4a1;
+  --input-focus-border: #076678;
+  --button-hover: #d5c4a1;
+
+  /* Sliders & scrollbars */
+  --slider-track: #d5c4a1;
+  --slider-thumb: #3c3836;
+  --slider-thumb-hover: #b57614;
+  --scrollbar-thumb: #bdae93;
+  --scrollbar-thumb-hover: #a89984;
+  --scrollbar-track: transparent;
+}
+
+/* Text selection — Gruvbox highlights selections in a warm neutral tone */
+[data-theme='psygruv-light'] ::selection {
+  background: rgba(215, 153, 33, 0.35);
+  color: #282828;
+}
+
+/* Keyboard focus ring in gruvbox blue, as gruvbox does for focused UI */
+[data-theme='psygruv-light'] :focus-visible {
+  outline-color: #076678;
+}
