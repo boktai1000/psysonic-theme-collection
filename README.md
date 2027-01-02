@@ -256,6 +256,7 @@ The Microsoft Zune.
 
 ```
 downloads/<Family>/<Theme> - vX.X.X.zip   ready to import into Psysonic
+downloads/<Family>/Archive/              older versions, kept for reference
 screenshots/<theme-id>.jpg                one screenshot per theme, plus showcase.jpg with all of them
 themes/<family>/<theme-id>/               source: manifest.json, theme.css, thumbnail.png (if there is one)
 ```
