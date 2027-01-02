@@ -49,8 +49,8 @@
   --player-control: #5a2d12;
   --player-control-hover: #e4161b;
   --player-control-hover-bg: rgba(90, 45, 18, 0.12);
-  --player-time-toggle-hover: #e4161b;
-  --player-time-toggle-active: #e4161b;
+  --player-time-toggle-hover: rgba(90, 45, 18, 0.14);
+  --player-time-toggle-active: rgba(90, 45, 18, 0.24);
   --player-border: #34d312;
 
   /* Sidebar: white on blue, red active item (the cap) */
@@ -106,11 +106,8 @@
   background-size: 1280px 800px, 480px 64px, 100% 4px, 48px 24px, 100% 64px, 160px 100px !important;
 }
 
-/* Top bar: sky (selector names are best guesses) */
-[data-theme='psy64-plumber'] .content-header,
-[data-theme='psy64-plumber'] .topbar,
-[data-theme='psy64-plumber'] .top-bar,
-[data-theme='psy64-plumber'] .main-header {
+/* Top bar: sky */
+[data-theme='psy64-plumber'] .content-header {
   background-color: #6fa8f5 !important;
   background-image: url("data:image/png,%89PNG%0D%0A%1A%0A%00%00%00%0DIHDR%00%00%00x%00%00%00%10%08%06%00%00%00%DD%C3%BB%E5%00%00%02%F5IDATx%DA%ED%98%5BO%13Q%14%85%BF%29%97Bm%A1%A5V%40%0CH%F0%9Ex%09%89%FA%E2%93%3F%9C%27_%C4x%7DP1%10%AC%11D%0B%B4Pz%A1-%1D_%D6IN%263%ED%14ihkwr2I%E7%DC%F6%5E%7B%AD%BD%3B%8E%EB%BA%0Cmp-2%0C%C1%60%DB%E8%7F%E8%F3%2Ap%07%B8%0E%A4%8180%A1do%02U%E0%048%00v%81o%C0%BB~u%D6%19P%89~%09%DC%02%E6%80%140%09%8C%00g%40E%BFe%80%24%10%03%A2%16%C0%A7%40%19%28%009%60%07%D8%04%DE%02%9F%86%0C%BE%5C%7B%06%3C%05n%03%0B%C0U%60J%0C5%00W%81c%01%3B%AD%E7%B8%F5%BE%A6%840%B1%A9%0B%F4G%3E%89%92%07%F6%94%00k%83%0C%F0s%60I%AC%98%F2%91%BCc%B1%21%0B%BC%EE%A2%3FKb%ED5%DD%25%0D%24%7C%00%1E%97%047%04T%2B%06%27%A5%06A%89%B2%0F%3C%00%EE%03o%80%F5A%02%F8%85%9C%5B%04f%15%8C%B8%0F%23N%14%B0%DF%C0c%E03%F0%AA%0B%FEd%05n%02%18%03%5C%9D%1F%04%CC%0E%E0%04%D4%E0%26%B0%12%22Q%1C%B1%BC%A8%04%BBh%80W%80%1B%01%A5%26%0F%FC%04%B6%FE%05%E0%BB%C0%B2%00L%01W%E4%98%09%C8%94%1A%96%8C%24%CF%FB%BE%06%94%80%23%CD5%EFoZ%01-%8A-%9B%0A%EEym%5D%A3%5D%0Dn%27%ADF%EA%C3%26%CA%1F%ED%97%BD%40P%9FXq%9FQ%DC%A2%D6%F9%A7%8A%EB%A1%88%B3%0D%7C%F0%82%DD%AA%C9Z%95%EC%2CZ%87%24%14%2C%2F%80g%AAwA5%AD%2C%80%F7u%29%EF%FA%8A%82u%A0%40m%ABs%CD%F5x%B3%16%94%28a%D7%D9%F1t%ACD%AAh%AD%E9%23%DA5%83F%8D%B6%80%F7v%19%1CmQS%1F%2A%83%CC%21%29%EB%2F%C5%98uP%DD%92%B5%92%D67%7C%18%5C%D5%A5%27%7D%D6W%2C%19%CF%01%F3%1A%1Fu%E1%CB%B2%B5%0E%9B%A7N%9A%BC%7D%016%21%1CL%3C%1A%9AS%D2%DAi%3D%BD%C4%89j%9D%AB%18%96D%C2%D90%12%3D%A3M%13%92%86%B8%9E%B1%00%80%22%3A%A8%20%B9%F2%EBJ%93%DA%C3o%FD%98%E6%BB%1E%C6%CF%F5Y%17%DFI%93%17%D30%00%1B%06%1B%80%CB%2A%5DGz%D7%08%60%F0%91F%C1%92%EB%B6%00%1F%2A%CB%8A%02%DA%80%E2hs%3F%06%97%C4B%23%17M%8D%059%EB%C8%C1z%0B%06%9B%CB%E6u%87%BD%3E%038l%93W%D3%9C%98%C5D%9B%C1%23V%AC%0B%C0%86%F6%BB%B4%1A%5CQ2%98%C3~%00_%04%EC%B2%B2%3Am%25K%BF%D4%E0n%D4%EE%B4~K%84dp%5E%A4%D9%05%BEkN%E8.%3A%CC%97%ACv%5D%B4%A9%B1y%2B%936%3C%7B%C4%E5p%C6%92%ACH%17%BA%E8%5E%B5%7B%1E%B2%A4%AD%7F%14%ADj%B0Iz%9B4_%87%9F%2A%7B%D72%FA%0E%3E%EF%A3%88%DE.%DA%28%E2%2F%7D%0F%3F%97%9A%0D%01%1Ep%FB%0B-%3D%5DJ%D42%96l%00%00%00%00IEND%AEB%60%82"), linear-gradient(180deg, #3a86f0 0%, #9ccaff 100%) !important;
   background-repeat: repeat-x, no-repeat !important;
@@ -193,4 +190,14 @@
    accent-coloured on hover, so it vanishes into the accent circle. */
 [data-theme='psy64-plumber'] .song-list-row.is-current .song-list-row-btn--play:hover {
   color: var(--text-on-accent);
+}
+
+/* Queue title: it inherits the page's navy text, so set it for the red panel. */
+[data-theme='psy64-plumber'] .queue-panel .queue-header h2 {
+  color: var(--text-primary);
+}
+
+/* Open playlist in the sidebar: the song count follows the label colour. */
+[data-theme='psy64-plumber'] .sidebar-playlist-item.active .sidebar-playlist-count {
+  color: var(--sidebar-item-active-text);
 }
