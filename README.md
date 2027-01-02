@@ -32,8 +32,8 @@ Nintendo 64 games, with low-res textures and each game's key colors.
 
 | Theme | Version | Mode | Download | Source |
 |---|---|---|---|---|
-| **Psy64 - Plumber** | 1.0.3 | Light | [Psy64 - Plumber - v1.0.3.zip](downloads/Psy64/Psy64%20-%20Plumber%20-%20v1.0.3.zip) | [`psy64-plumber`](themes/psy64/psy64-plumber) |
-| **Psy64 - Agent** | 1.0.4 | Dark | [Psy64 - Agent - v1.0.4.zip](downloads/Psy64/Psy64%20-%20Agent%20-%20v1.0.4.zip) | [`psy64-agent`](themes/psy64/psy64-agent) |
+| **Psy64 - Plumber** | 1.0.4 | Light | [Psy64 - Plumber - v1.0.4.zip](downloads/Psy64/Psy64%20-%20Plumber%20-%20v1.0.4.zip) | [`psy64-plumber`](themes/psy64/psy64-plumber) |
+| **Psy64 - Agent** | 1.0.5 | Dark | [Psy64 - Agent - v1.0.5.zip](downloads/Psy64/Psy64%20-%20Agent%20-%20v1.0.5.zip) | [`psy64-agent`](themes/psy64/psy64-agent) |
 
 - **Psy64 - Plumber**: Super Mario 64 castle grounds: sky, red roof and stone-brick wall, blue sidebar, red queue, grassy player bar and hidden Power Stars. Not affiliated with Nintendo.
 - **Psy64 - Agent**: Inspired by GoldenEye 007 on the N64: Facility concrete and tile, Golden Gun gold accents, a red-to-yellow health arc and blue armor arc. Not affiliated with Nintendo, Rare, MGM or Microsoft.

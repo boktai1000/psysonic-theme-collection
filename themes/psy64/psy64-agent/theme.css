@@ -20,7 +20,7 @@
 
   --text-primary: #eef0f1;
   --text-secondary: #c2c7ca;
-  --text-muted: #9098a0;
+  --text-muted: #b0b7bb;
   --text-on-accent: #1a1405;
 
   /* Golden Gun gold is the main accent, armor blue is the second */
@@ -55,8 +55,8 @@
   --player-control: #e8ffec;
   --player-control-hover: #f5cf4a;
   --player-control-hover-bg: rgba(230, 180, 34, 0.16);
-  --player-time-toggle-hover: #ffdc66;
-  --player-time-toggle-active: #e6b422;
+  --player-time-toggle-hover: rgba(230, 180, 34, 0.2);
+  --player-time-toggle-active: rgba(230, 180, 34, 0.34);
   --player-border: #4fae63;
 
   /* Rows */
@@ -66,7 +66,7 @@
   --row-divider: #3a3f42;
   --row-text: #eef0f1;
   --row-text-secondary: #c2c7ca;
-  --row-text-muted: #9098a0;
+  --row-text-muted: #b0b7bb;
   --col-header-text: #b0b7bb;
   --col-resize-active: #e6b422;
 
@@ -172,4 +172,20 @@
    accent-coloured on hover, so it vanishes into the accent circle. */
 [data-theme='psy64-agent'] .song-list-row.is-current .song-list-row-btn--play:hover {
   color: var(--text-on-accent);
+}
+
+/* Player clock: the app sizes it in plain character widths, so add room for the
+   letter spacing. Without it the digits run into the swap icon and the waveform. */
+[data-theme='psy64-agent'] .player-time-toggle .player-time-toggle__label {
+  flex-basis: calc(var(--playbar-clock-signed-ch, 5) * (1ch + 0.06em));
+  width: calc(var(--playbar-clock-signed-ch, 5) * (1ch + 0.06em));
+}
+[data-theme='psy64-agent'] .player-waveform-section > .player-time:first-child {
+  flex-basis: calc(var(--playbar-clock-body-ch, 4) * (1ch + 0.06em));
+  width: calc(var(--playbar-clock-body-ch, 4) * (1ch + 0.06em));
+}
+
+/* Open playlist in the sidebar: the song count follows the label colour. */
+[data-theme='psy64-agent'] .sidebar-playlist-item.active .sidebar-playlist-count {
+  color: var(--sidebar-item-active-text);
 }
