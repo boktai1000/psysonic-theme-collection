@@ -177,9 +177,9 @@ Google Play Music.
 
 | Theme | Version | Mode | Download | Source |
 |---|---|---|---|---|
-| **PsyPlay Light** | 1.0.3 | Light | [PsyPlay - Light - v1.0.3.zip](downloads/PsyPlay/PsyPlay%20-%20Light%20-%20v1.0.3.zip) | [`psyplay-light`](themes/psyplay/psyplay-light) |
-| **PsyPlay Dark** | 1.0.2 | Dark | [PsyPlay - Dark - v1.0.2.zip](downloads/PsyPlay/PsyPlay%20-%20Dark%20-%20v1.0.2.zip) | [`psyplay-dark`](themes/psyplay/psyplay-dark) |
-| **PsyPlay Robot** | 1.0.15 | Light | [PsyPlay - Robot - v1.0.15.zip](downloads/PsyPlay/PsyPlay%20-%20Robot%20-%20v1.0.15.zip) | [`psyplay-robot`](themes/psyplay/psyplay-robot) |
+| **PsyPlay Light** | 1.0.5 | Light | [PsyPlay - Light - v1.0.5.zip](downloads/PsyPlay/PsyPlay%20-%20Light%20-%20v1.0.5.zip) | [`psyplay-light`](themes/psyplay/psyplay-light) |
+| **PsyPlay Dark** | 1.0.4 | Dark | [PsyPlay - Dark - v1.0.4.zip](downloads/PsyPlay/PsyPlay%20-%20Dark%20-%20v1.0.4.zip) | [`psyplay-dark`](themes/psyplay/psyplay-dark) |
+| **PsyPlay Robot** | 1.0.16 | Light | [PsyPlay - Robot - v1.0.16.zip](downloads/PsyPlay/PsyPlay%20-%20Robot%20-%20v1.0.16.zip) | [`psyplay-robot`](themes/psyplay/psyplay-robot) |
 | **PsyPlay Robot Night** | 1.0.0 | Dark | [PsyPlay - Robot Night - v1.0.0.zip](downloads/PsyPlay/PsyPlay%20-%20Robot%20Night%20-%20v1.0.0.zip) | [`psyplay-robot-night`](themes/psyplay/psyplay-robot-night) |
 
 - **PsyPlay Light**: Inspired by Google Play Music (GPM). Clean white cards, a soft grey canvas and an unmistakable orange glow. Orange you glad it's back? Not affiliated with Google.
